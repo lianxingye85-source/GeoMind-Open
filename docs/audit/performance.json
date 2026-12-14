@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-26",
+  "environment": {
+    "os": "Debian GNU/Linux 13 x86_64",
+    "python": "3.12.14",
+    "sqlite": "3.53.1",
+    "visible_logical_cpus": 9,
+    "mem_total_kib": 10206468,
+    "transport": "HTTP loopback",
+    "sample_period_ms": 50
+  },
+  "restored_synthetic_baseline": {
+    "users": 30,
+    "server": "gunicorn 1 worker, 8 gthread",
+    "wall_seconds": 1.724,
+    "success": true,
+    "teacher_confirmed_unique_submissions": 30,
+    "teacher_verified_png": 30,
+    "png_bytes_each": 2566798,
+    "png_bytes_total": 77003940,
+    "rss_peak_mib": 279.7,
+    "cpu_seconds": 5.1,
+    "latencies": {
+      "catalog": {
+        "requests": 30,
+        "p50_ms": 46.84,
+        "p95_ms": 96.59,
+        "max_ms": 124.5
+      },
+      "course_page": {
+        "requests": 30,
+        "p50_ms": 281.92,
+        "p95_ms": 423.37,
+        "max_ms": 438.73
+      },
+      "login": {
+        "requests": 30,
+        "p50_ms": 346.84,
+        "p95_ms": 612.1,
+        "max_ms": 642.99
+      },
+      "png_upload": {
+        "requests": 30,
+        "p50_ms": 347.62,
+        "p95_ms": 620.17,
+        "max_ms": 670.4
+      },
+      "save_retry": {
+        "requests": 30,
+        "p50_ms": 62.97,
+        "p95_ms": 78.13,
+        "max_ms": 142.67
+      },
+      "stage_load": {
+        "requests": 30,
+        "p50_ms": 31.05,
+        "p95_ms": 99.76,
+        "max_ms": 102.53
+      },
+      "stage_save": {
+        "requests": 30,
+        "p50_ms": 52.76,
+        "p95_ms": 144.8,
+        "max_ms": 151.69
+      },
+      "stage_verify": {
+        "requests": 30,
+        "p50_ms": 219.98,
+        "p95_ms": 423.71,
+        "max_ms": 455.97
+      },
+      "teacher_summary": {
+        "requests": 9,
+        "p50_ms": 49.97,
+        "p95_ms": 444.09,
+        "max_ms": 444.09
+      }
+    },
+    "errors": []
+  },
+  "release": {
+    "users": 30,
+    "server": "gunicorn 1 worker, 8 gthread",
+    "wall_seconds": 1.457,
+    "success": true,
+    "teacher_confirmed_unique_submissions": 30,
+    "teacher_verified_png": 30,
+    "png_bytes_each": 2566798,
+    "png_bytes_total": 77003935,
+    "rss_peak_mib": 270.9,
+    "cpu_seconds": 5.52,
+    "latencies": {
+      "catalog": {
+        "requests": 30,
+        "p50_ms": 59.13,
+        "p95_ms": 98.41,
+        "max_ms": 103.0
+      },
+      "course_page": {
+        "requests": 30,
+        "p50_ms": 133.84,
+        "p95_ms": 300.08,
+        "max_ms": 315.27
+      },
+      "login": {
+        "requests": 30,
+        "p50_ms": 296.73,
+        "p95_ms": 513.72,
+        "max_ms": 525.28
+      },
+      "png_upload": {
+        "requests": 30,
+        "p50_ms": 239.96,
+        "p95_ms": 451.95,
+        "max_ms": 489.58
+      },
+      "save_retry": {
+        "requests": 30,
+        "p50_ms": 99.6,
+        "p95_ms": 118.61,
+        "max_ms": 173.79
+      },
+      "stage_load": {
+        "requests": 30,
+        "p50_ms": 103.83,
+        "p95_ms": 135.59,
+        "max_ms": 140.47
+      },
+      "stage_save": {
+        "requests": 30,
+        "p50_ms": 82.43,
+        "p95_ms": 178.57,
+        "max_ms": 241.0
+      },
+      "stage_verify": {
+        "requests": 30,
+        "p50_ms": 193.71,
+        "p95_ms": 262.77,
+        "max_ms": 287.32
+      },
+      "teacher_summary": {
+        "requests": 7,
+        "p50_ms": 86.42,
+        "p95_ms": 337.57,
+        "max_ms": 337.57
+      }
+    },
+    "errors": []
+  }
+}

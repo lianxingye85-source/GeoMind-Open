@@ -1,0 +1,8 @@
+{
+  "version": "R70",
+  "lesson": 8,
+  "release_date": "2026-11-07",
+  "asset_path": "/assets/lesson8-r70/",
+  "storage_schema": "lesson8-r67-compatible",
+  "verification": "verify_live.py checks the served homepage and JS/CSS/content/release bytes against the installed files"
+}

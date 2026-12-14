@@ -1,0 +1,101 @@
+/* Cine30: restrained materials and legible hierarchy. Maps/canvases retain business geometry. */
+html.ui29-ready body {background:var(--ui-bg-deep);color:var(--ui-text-on-paper);text-rendering:optimizeLegibility}
+html.ui29-ready :is(.tsb-page,.tsb2-page,.case43-page) {font-size:var(--type-body);line-height:1.75}
+html.ui29-ready :is(.tsb-sheet,.tsb2-hero-copy,.case43-home-sheet,.case43-brief,.case43-seal-panel) {background:var(--ui-paper)!important;border:1px solid var(--ui-border-subtle)!important;border-radius:var(--radius-card)!important;box-shadow:var(--shadow-sheet)!important;color:var(--ui-text-on-paper)}
+html.ui29-ready .tsb-panel.paper {background:var(--ui-paper-raised)!important;border-color:var(--ui-border-subtle)!important;border-radius:var(--radius-card)!important;box-shadow:none!important}
+html.ui29-ready :is(.tsb-panel:not(.paper),.tsb2-opening) {border-color:var(--ui-border-subtle)!important;border-radius:var(--radius-panel)!important;box-shadow:none!important}
+html.ui29-ready :is(#tsbCommandbar,#tsb2Commandbar,#case43Bar,.tsb2-bottom-axis,#tsbBottomAxis,#case43Axis,#case45FloatingAIHeader) {background:var(--ui-bg-toolbar)!important;border-color:var(--ui-border-subtle)!important;box-shadow:0 1px 0 rgba(233,223,194,.05)!important;backdrop-filter:none!important;color:var(--ui-text-primary)}
+html.ui29-ready body.tsb-allcases-mode #platform .content {background:var(--ui-bg-deep)!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.agri-card,.huaihe-card,.huaihe2-card,.ag2-card,.def-card,.card,.def-diagnosis-card,.def-evidence-card,.agri-stat,.agri-artifact,.def-framework>div,.def-archive-item,.ag2-archive-item) {background:var(--ui-paper)!important;border:1px solid var(--ui-border-subtle)!important;border-radius:var(--radius-card)!important;box-shadow:none!important;color:var(--ui-text-on-paper)!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.card .card,.agri-card .agri-card,.huaihe-card .huaihe-card,.huaihe2-card .huaihe2-card,.ag2-card .ag2-card,.def-card .def-card) {background:var(--ui-paper-raised)!important;box-shadow:none!important;border-color:rgba(105,119,98,.18)!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.agri-viewer-toolbar,.agri-tools,.ag2-map-head,.ag2-map-tools,.ag2-viewer-bar,.def-wb-head,.def-map-caption,.huaihe2-map-toolbar) {background:var(--ui-bg-toolbar)!important;border-color:var(--ui-border-subtle)!important;color:var(--ui-text-primary)!important}
+html.ui29-ready .login-side-v46 {background:rgba(10,25,25,.91)!important;border-left:1px solid rgba(192,177,138,.2)!important;backdrop-filter:none!important}
+html.ui29-ready .login-card-v46 {background:var(--ui-paper-raised)!important;border:1px solid #bdb89f!important;border-radius:var(--radius-sheet)!important;box-shadow:var(--shadow-floating)!important;padding:clamp(24px,2.6vw,42px)!important}
+html.ui29-ready .login-card-v46:before {display:none!important}
+html.ui29-ready .login-card-v46:after {color:#6f786a!important;opacity:.65}
+html.ui29-ready .login-card-v46 h2 {font-weight:650!important;letter-spacing:.025em!important;color:var(--ui-text-on-paper)!important}
+html.ui29-ready .login-card-v46 :is(.hint,.demo) {color:var(--ui-text-paper-muted)!important;font-size:13px!important;line-height:1.75!important}
+html.ui29-ready .login-card-v46 label {font-size:14px!important;color:#344c3d!important}
+html.ui29-ready .login-card-v46 .primary-btn {background:#244a3e!important;border-color:#315c4e!important;box-shadow:none!important;color:#fff9e8!important}
+html.ui29-ready .login-card-v46 .secondary-btn {background:#f1edde!important;border-color:#bcb9a5!important;color:#374d3e!important}
+html.ui29-ready .login-side-v46 .course-intro-v46 {background:transparent!important;border:0!important;border-top:1px solid rgba(204,190,151,.25)!important;border-radius:0!important;box-shadow:none!important}
+html.ui29-ready body.tsb-teacher-role #platform>.sidebar {background:#102624!important;border-right:1px solid var(--ui-border-subtle)!important}
+html.ui29-ready body.tsb-teacher-role #platform>.main {background:#e9e9df!important}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher {background:#f4f3e9!important;border:1px solid #d1d1c0!important;border-radius:var(--radius-card)!important;box-shadow:none!important}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero {background:#18362f!important;border:1px solid #526a54!important;border-radius:var(--radius-panel)!important;box-shadow:none!important}
+html.ui29-ready #page-teacher :is(.stat,.card,.tsb39-dispatch-panel,.tsb39-dossier,.tsb39-answer-file) {background:#fffef7!important;border:1px solid #d3d3c3!important;border-radius:var(--radius-card)!important;box-shadow:none!important;color:#2b4033!important}
+html.ui29-ready #page-teacher .stat :is(b,strong,.value) {color:#234b3a!important}
+html.ui29-ready #page-teacher :is(h2,h3) {letter-spacing:.01em}
+html.ui29-ready #page-teacher :is(p,li,td,th,label) {line-height:1.7}
+html.ui29-ready #page-teacher :is(input,textarea,select) {font-size:15px!important}
+html.ui29-ready #page-teacher :is(table,.tsb39-dossier) {font-size:14px}
+@media(max-width:900px){html.ui29-ready :is(#tsbCommandbar,#tsb2Commandbar,#case43Bar){backdrop-filter:none!important}}
+@media(prefers-reduced-transparency:reduce){html.ui29-ready .login-side-v46{background:#102624!important}}
+@media(prefers-contrast:more){html.ui29-ready :is(.tsb-sheet,.tsb-panel.paper,.tsb2-hero-copy,.case43-home-sheet){border-width:2px!important}}
+/* Later courses inherit the same paper, ink and information hierarchy. */
+html.ui29-ready body.tsb-allcases-mode {--case-paper:var(--ui-paper);--case-ink:var(--ui-text-on-paper);--case-brass:var(--ui-brass);--case-green:#23493b}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.agri-card,.huaihe-card,.huaihe2-card,.ag2-card,.def-card,.card) :is(h2,h3,h4) {color:#2b4435!important;font-weight:600!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.agri-card,.huaihe-card,.huaihe2-card,.ag2-card,.def-card,.card) :is(p,label,li) {font-size:16px!important;line-height:1.75!important;color:#34483a}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.muted,.source,.agri-help,.agri-caption,.huaihe-source,.huaihe2-source,.ag2-source,.def-soft-hint,.def-count,.def-status,.ag2-status) {color:#61705e!important;font-size:14px!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.checkpoint,.notice,.theory-note-v74,.agri-ai-output,.ag2-notice,.ag2-callout,.ag2-ai-box,.ag2-ai-output,.def-ai-box,.def-inline-note,.def-lock,.ag2-viewer-note,.agri-stage-note) {background:#e9eddf!important;border-color:#bac5ad!important;color:#344c3a!important;box-shadow:none!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.badge,.agri-badge,.huaihe-badge,.huaihe2-badge,.ag2-badge,.def-chip,.def-step-chip,.source-pill,.def-tags span) {background:#e6e9da!important;color:#4b604a!important;border-color:#b8c3aa!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(th,.ag2-region-head) {background:#e1e6d7!important;color:#344c39!important;border-color:#bec8b3!important}
+html.ui29-ready body.tsb-allcases-mode #platform td {border-color:#cbd2bf!important;color:#334b39!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.btn,.ag2-btn) {background:#f2f2e6!important;border-color:#a7b599!important;color:#364e3c!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.btn.primary,.btn.green,.ag2-btn.primary,.btn.active,.ag2-btn.active) {background:#2d503d!important;border-color:#527056!important;color:#fffced!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.def-choice,.ag2-group-card,.agri-task) {background:#f3f4e8!important;border-color:#bdc7ad!important;color:#3c533d!important}
+html.ui29-ready body.tsb-allcases-mode #platform :is(.def-choice.active,.ag2-group-card.active) {background:#e3e9d6!important;outline:2px solid #698365}
+/* Login hierarchy: identity first; recruitment text remains readable below it. */
+html.ui29-ready .login-side-v46 {gap:18px!important}
+html.ui29-ready .login-side-v46 .login-card-v46 {order:0;flex:0 0 auto;padding:28px 26px 30px!important}
+html.ui29-ready .login-side-v46 .course-intro-v46 {order:1;flex:0 1 auto;max-height:162px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#657661 transparent;padding:14px 6px 3px!important;margin:0!important;font-size:13px!important;line-height:1.85!important;color:#bcc9b9!important;border:0!important;border-top:1px solid rgba(185,171,129,.25)!important;letter-spacing:.015em!important}
+html.ui29-ready .login-side-v46 .course-intro-v46:after {display:none!important}
+html.ui29-ready .course-intro-v46 .tsb-intro-file {border:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;color:#c9b885!important;font-size:11px!important;font-weight:550!important;letter-spacing:.11em!important}
+html.ui29-ready .course-intro-v46 p {max-width:36ch;margin:8px 0 0!important;line-height:1.85!important;color:inherit!important}
+html.ui29-ready .login-card-v46 .login-actions {display:grid!important;grid-template-columns:1fr 1fr;gap:10px!important}
+html.ui29-ready .login-card-v46 .login-actions button {padding:11px 8px!important;min-height:44px!important;font-size:14px!important;font-weight:550!important;line-height:1.5!important;white-space:normal}
+html.ui29-ready .login-card-v46 .demo {background:#f0f2e6!important;border:1px solid #d3d9c7!important;border-radius:5px!important;color:#64715e!important;box-shadow:none!important;padding:11px 12px!important}
+html.ui29-ready .login-card-v46 .teacher-entry {background:transparent!important;border:0!important;border-top:1px solid #dedfcf!important;border-radius:0!important;box-shadow:none!important;color:#5c6e56!important;font-size:13px!important;font-weight:500!important;justify-content:flex-start!important;padding:12px 0 0!important;margin:15px 0 0!important;transform:none!important}
+html.ui29-ready .login-card-v46 .teacher-entry:before {display:none!important}
+@media(min-width:781px) and (max-height:740px){html.ui29-ready .login-side-v46{padding-top:18px!important;padding-bottom:18px!important;gap:14px!important}html.ui29-ready .login-side-v46 .course-intro-v46{max-height:130px}html.ui29-ready .login-side-v46 .login-card-v46{padding:23px 24px 26px!important}}
+@media(max-width:780px){html.ui29-ready .login-side-v46 .course-intro-v46{max-height:none;overflow:visible}html.ui29-ready .login-side-v46 .course-intro-v46 p{max-width:48ch}}
+/* The investigation workspace supplies its own navigation and product framing. */
+html.cine30-ready body.tsb-historical-mode #platform .footer-note {display:none!important}
+html.cine30-ready .cine30-hearing>.case44-flow {display:none!important}
+/* Frequent case navigation must not retain the legacy opacity entrance compositor layer. */
+html.cine30-ready body:is(.tsb-historical-mode,.tsb2-modern-mode) #platform>.main .content>.page:not(.hidden) {animation:none!important}
+/* Narrow screens retain navigation while the rail owns the duplicate investigation tools. */
+@media(max-width:680px){
+ html.cine30-ready body.tsb-historical-mode #tsbCommandbar {gap:7px!important;padding:0 8px!important;box-sizing:border-box}
+ html.cine30-ready #tsbCommandbar :is(.tsb-status,.tsb-avatar,#tsbCommandUser,.tsb-icon-button) {display:none!important}
+ html.cine30-ready #tsbCommandbar .tsb-mark {width:30px;height:30px;flex:0 0 30px;padding:4px;box-sizing:border-box}
+ html.cine30-ready #tsbCommandbar .tsb-title {display:block!important;min-width:0;flex:1 1 auto}
+ html.cine30-ready #tsbCommandbar .tsb-title b {font-family:system-ui,"Microsoft YaHei",sans-serif;font-size:12px;line-height:1.5;font-weight:550}
+ html.cine30-ready #tsbCommandbar .tsb-title small {display:none!important}
+ html.cine30-ready #tsbCommandbar .tsb-btn {width:auto!important;min-width:0!important;flex:0 0 auto;padding:8px 9px!important;font-size:12px!important;line-height:1.3!important;white-space:nowrap}
+ html.cine30-ready #tsbCommandbar .tsb35-fullscreen {width:32px!important;height:34px!important;min-width:32px!important;padding:5px!important;flex:0 0 32px;box-sizing:border-box}
+ html.cine30-ready #tsbBottomAxis {padding:0!important}
+ html.cine30-ready #tsbBottomAxis:before {display:none!important}
+ html.cine30-ready #tsbBottomAxis .nav-btn {min-width:0;gap:4px!important;padding:5px 3px!important;font-size:0!important;border-right:1px solid #bdaf8430!important}
+ html.cine30-ready #tsbBottomAxis .nav-btn:before {display:block;content:'01';font:12px/1.5 Georgia,serif;color:#c8b584}
+ html.cine30-ready #tsbBottomAxis .nav-btn:nth-child(2):before {content:'02'}
+ html.cine30-ready #tsbBottomAxis .nav-btn:nth-child(3):before {content:'03'}
+ html.cine30-ready #tsbBottomAxis .nav-btn:nth-child(4):before {content:'04'}
+ html.cine30-ready #tsbBottomAxis .nav-btn span {max-width:100%;box-sizing:border-box;white-space:normal!important;font-size:10px!important;line-height:1.3!important;padding:0 2px!important;border:0!important;border-radius:0!important;background:transparent!important}
+ html.cine30-ready #tsbBottomAxis .nav-btn.active {background:#a18e5820!important}
+ html.cine30-ready #tsbBottomAxis .nav-btn.active:before {color:#f4dba3}
+}
+/* Legacy narrow-screen #platform.shell display rules must respect login visibility. */
+html.cine30-ready #platform.hidden {display:none!important}
+html.cine30-ready #platform:has(>#courseHub:not(.hidden))>:not(#courseHub) {visibility:hidden!important}
+@media(max-width:780px){
+ html.cine30-ready .login-hero-v46 {display:block!important;min-height:0!important;padding:112px 22px 30px!important}
+ html.cine30-ready .hero-heading-v46 {position:relative!important;left:auto!important;top:auto!important;width:100%!important;max-width:none!important;margin:0!important}
+ html.cine30-ready .ink-subtitle-main-v181 {font-size:clamp(26px,7.7vw,36px)!important;line-height:1.35!important;white-space:normal!important;padding-left:48px!important}
+ html.cine30-ready .ink-subtitle-main-v181:before {left:0!important;width:38px!important;height:38px!important;font-size:25px!important}
+ html.cine30-ready .ink-subtitle-main-v181:after {left:48px!important;font-size:7px!important;letter-spacing:.1em!important}
+ html.cine30-ready .ink-subtitle-note-v181 {font-size:15px!important;line-height:1.75!important;margin:20px 0 0!important;white-space:normal!important}
+ html.cine30-ready .quote-carousel {position:relative!important;left:auto!important;bottom:auto!important;width:100%!important;max-width:100%!important;box-sizing:border-box;margin:27px 0 0!important;padding:16px 18px!important}
+ html.cine30-ready .quote-carousel blockquote {font-size:16px!important;line-height:1.8!important}
+ html.cine30-ready .login-side-v46 {position:relative!important;right:auto!important;top:auto!important;width:auto!important;min-height:0!important;margin:0!important;padding:24px 20px!important}
+}

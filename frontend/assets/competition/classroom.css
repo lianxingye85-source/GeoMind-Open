@@ -1,0 +1,35 @@
+.competition-entry {margin-top:12px; border-top:1px solid #b8aa8780; padding-top:10px; color:#28453b; font:600 15px/1.45 "Microsoft YaHei",sans-serif}
+.competition-entry .actions {display:flex; flex-wrap:wrap; gap:8px; margin-top:6px}
+.competition-entry button,.competition-dialog button,[data-open-ai-rules] {border:1px solid #908361; border-radius:6px; background:#f7f0dc; color:#214437; padding:7px 12px; font:600 15px/1.35 "Microsoft YaHei",sans-serif; cursor:pointer}
+.competition-entry button:disabled {opacity:.56;cursor:wait}
+.competition-entry small {display:block; margin:4px 0; font-weight:400}
+.competition-dialog {max-width:min(500px,90vw); padding:24px; color:#21382f; background:#faf6e9; border:1px solid #afa078; border-radius:12px; font:16px/1.7 "Microsoft YaHei",sans-serif}
+.competition-dialog::backdrop {background:#062920a8}
+.competition-dialog h2 {margin:0 0 10px;font-size:23px}
+.competition-dialog select {width:100%; padding:7px}
+.competition-dialog fieldset {border:0;padding:10px 0; margin:0}
+.competition-dialog label {display:block;padding:4px}
+.demo-session #case45CatalogHeader .case45-brand::after,.demo-session #roleText::after {content:" · 演示数据";color:inherit}
+.competition-toolbar {display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.competition-entry button:focus-visible,.competition-dialog :focus-visible {outline:3px solid #94702d;outline-offset:2px}
+@media(max-height:800px){.login-side-v46{overflow:auto!important}.competition-entry{margin-top:6px;padding-top:6px}.competition-entry .actions{gap:5px}}
+
+/* Keep the data origin visible on maps, signed documents and classroom screenshots. */
+.demo-session body::after {
+  content: "演示数据";
+  position: fixed;
+  z-index: 2147483646;
+  left: 50%;
+  bottom: 5px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  color: #f8f3dc;
+  background: #284a40;
+  border: 1px solid #bba878;
+  border-radius: 3px;
+  padding: 2px 7px;
+  font: 12px/1.25 "Microsoft YaHei", sans-serif;
+}
+@media print {
+  .demo-session body::after { color: #222; background: #fff; }
+}

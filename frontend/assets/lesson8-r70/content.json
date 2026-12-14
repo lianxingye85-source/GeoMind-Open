@@ -1,0 +1,1201 @@
+{
+  "criteria": [
+    {
+      "id": "connection",
+      "name": "空间连接",
+      "prompt": "在图上指出两侧海域。对哪一条具体航线，它提供了怎样的连接？",
+      "evidence": "地图位置、海域与岛屿、航线方向"
+    },
+    {
+      "id": "navigation",
+      "name": "通航条件",
+      "prompt": "先看宽度和海底地形，再说明还需哪些航道、吃水或风浪资料，才能判断通行条件。",
+      "evidence": "海底地形、航道水深、船舶吃水、风浪与流速"
+    },
+    {
+      "id": "alternative",
+      "name": "替代代价",
+      "prompt": "假设本组海峡暂时不能通行，给同一起讫港找一条替代路线。代价增加在哪里？",
+      "evidence": "起讫港相同的路线比较、航程、航时、补给与中转"
+    },
+    {
+      "id": "network",
+      "name": "网络联系",
+      "prompt": "选一条“港口—通道—港口”联系。若通道受影响，船期、转运或货物供应怎样变化？",
+      "evidence": "分时段船流、货种、港口联系、运输与生产安排"
+    }
+  ],
+  "cards": [
+    {
+      "id": "hu",
+      "title": "跟着胡焕庸读地图：台湾与琉球为什么要放在一起研究？",
+      "text": "1945年，胡焕庸出版《台湾與琉球》。书中先辨认位置、海域与地形，再讨论产业、交通和历史联系，最后联系当时的国家处境提出判断。下面沿原著的材料次序读三处证据。",
+      "task": "选一处原著证据，在本组诊断中写出“我在图文中看到……，因此在……条件下可以判断……”。",
+      "note": "下列步骤是依据原著组织的课堂阅读路径。原著结论放在1945年的战争背景中理解；今天的航运判断使用现代地图和资料。",
+      "sourceKeys": [
+        "hu",
+        "hu_ecnu"
+      ],
+      "images": [
+        "hu_original_005.jpg",
+        "hu_original_037.jpg",
+        "hu_original_050.jpg"
+      ],
+      "imageCaptions": [
+        "原著第1页：台湾的位置、周边海域与水深比较",
+        "原著第64—65页：经济联系、交通位置与国防判断",
+        "原著附图九：琉球群岛；附图八：澎湖列岛"
+      ],
+      "storySteps": [
+        {
+          "title": "起点｜为什么研究这组岛屿？",
+          "text": "书写于抗战后期。胡焕庸关心台湾、琉球与中国沿海的关系，把区域地理研究带入当时的经济、交通和国防问题。先找出他要解释的空间关系。",
+          "evidence": "原著出版时间与末章讨论；不能用今天的船流倒推当年的格局。",
+          "question": "观察东亚图：大陆沿海、台湾、琉球群岛和太平洋，怎样彼此相接？",
+          "image": "hu_original_050.jpg"
+        },
+        {
+          "title": "定位｜从相对位置读出连接",
+          "text": "第1页写台湾与福建相望，经台湾海峡连通东海、南海；向东北联系琉球，向南隔巴士海峡联系吕宋。地名在这里组成了联系，而不是一串孤立地点。",
+          "evidence": "原著第1页“位置”与附图九。",
+          "question": "把这组位置关系换成现代地图上的箭头。哪些箭头需要经过海峡？",
+          "image": "hu_original_005.jpg"
+        },
+        {
+          "title": "比较｜同一座岛，两侧海底不同",
+          "text": "同页对比台湾海峡较浅、台湾东侧海域较深。这样的比较把“位置在哪里”推进到“自然条件有什么差别”。具体船舶能否通过，还要查现代航道水深与吃水要求。",
+          "evidence": "原著第1页的两侧水深描述；数值属于当时资料。",
+          "question": "原著这条证据能支持“东西两侧海底不同”，能直接证明某条海峡今天最重要吗？",
+          "image": "hu_original_005.jpg"
+        },
+        {
+          "title": "联结｜由地方条件走向更大的区域",
+          "text": "第64页先讨论台湾与内地的物产交换，再将岛屿位置放到太平洋交通与国防中思考。经济联系与区位证据共同进入论证。",
+          "evidence": "原著第64—65页，物产交换段与末段。",
+          "question": "位置图能说明连接的可能性。要说明实际联系有多强，还要补充哪类资料？",
+          "image": "hu_original_037.jpg"
+        },
+        {
+          "title": "迁移｜我们怎样判断三条海峡？",
+          "text": "沿用“提出问题—比较位置与条件—追踪区域联系—形成判断”的做法。本课加入现代航路和绕行案例，由三个研究组各自写出有条件、有证据的判断。",
+          "evidence": "原著阅读方法与本课现代资料结合；四类标准是课堂转化，不是原著的现成表格。",
+          "question": "请完成自己的四项判断。结论要说清“对谁、在什么情况下、为什么重要”。"
+        }
+      ],
+      "imageDimensions": [
+        [
+          1600,
+          1065
+        ],
+        [
+          1600,
+          1065
+        ],
+        [
+          1600,
+          1065
+        ]
+      ]
+    },
+    {
+      "id": "seafloor",
+      "title": "海底也有高低起伏",
+      "text": "大陆架是大陆边缘向海延伸的较平缓浅海海底；海槽是较狭长的海底低地。深色不一定代表深水，先读图例。比较海峡时，把海域整体地形与船舶实际经过的航道分开：通航要看航道水深、吃水、富余水深，以及风浪、流速和航道组织。",
+      "task": "先读图例，再指出本组海峡的一项自然条件；接着选择一种船舶，说明还缺什么资料才能判断它能否通行。",
+      "sourceKeys": [
+        "shelf",
+        "gebco",
+        "luzon"
+      ],
+      "evidenceChain": [
+        "海底地形提供区域背景",
+        "具体航道决定沿线限制",
+        "船舶吃水与航道条件匹配",
+        "风浪、流速和管理影响实际通行"
+      ]
+    },
+    {
+      "id": "panama",
+      "title": "2023年巴拿马：海路为什么怕少雨？",
+      "text": "运河船闸用淡水升降船舶。2023年流域少雨，加通湖水位偏低。管理局当年12月公告列出的日通行安排为22艘，常规为36艘，并宣布2024年1月16日起增至24艘。限行程度随水情和节水措施调整。",
+      "task": "指图解释“少雨怎样影响远洋船”。再判断：湖水回升后，通行量是否一定立即回到原水平？还要看什么？",
+      "sourceKeys": [
+        "panama",
+        "image_panama_2023_nasa",
+        "image_panama_esa_radar",
+        "esa_license"
+      ],
+      "evidenceChain": [
+        "流域少雨",
+        "湖泊蓄水减少",
+        "船闸用水与允许吃水受约束",
+        "限航、等待或调整运输安排"
+      ],
+      "dataPoints": [
+        {
+          "label": "常规日通行安排",
+          "value": "36艘"
+        },
+        {
+          "label": "2023年12月公告时",
+          "value": "22艘"
+        },
+        {
+          "label": "2024年1月16日起",
+          "value": "24艘"
+        }
+      ],
+      "images": [
+        "panama-2023-nasa.jpg",
+        "panama-esa-radar.jpg"
+      ],
+      "imageCaptions": [
+        "2023年8月18日Landsat 8影像。图中的船舶在运河太平洋一侧等候；需要结合供水与限航材料解释，不能仅凭影像判断每艘船的等待原因。",
+        "雷达合成图：2020年蓝色、2021年绿色、2022年红色。彩色点状痕迹反映船舶活动，中央黑色曲折水体为加通湖；此图用于识别运河空间结构，不是2023年干旱影像。"
+      ],
+      "imageCredits": [
+        {
+          "source": "NASA Earth Observatory / Wanmei Liang；USGS Landsat 8",
+          "url": "https://science.nasa.gov/earth/earth-observatory/panama-canal-traffic-backup-151778/",
+          "license": "NASA / USGS公开影像；保留署名，不作官方背书",
+          "licenseUrl": ""
+        },
+        {
+          "source": "Contains modified Copernicus Sentinel data (2020–22), processed by ESA",
+          "url": "https://www.esa.int/ESA_Multimedia/Images/2023/10/Earth_from_Space_Panama_Canal",
+          "license": "CC BY-SA 3.0 IGO",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/"
+        }
+      ],
+      "imageDimensions": [
+        [
+          784,
+          708
+        ],
+        [
+          1623,
+          1623
+        ]
+      ]
+    },
+    {
+      "id": "redsea",
+      "title": "2024年红海：绕开风险，为何仍会堵港？",
+      "text": "红海安全风险使部分亚欧航线改绕好望角。航程和船期改变，船舶集中到港，转运需求也增加。新加坡交通部2024年8月答复显示，该港5月平均等泊约2—3天，6月降至不足2天。",
+      "task": "从地图上的红海出发，沿“改道—船期—到港—转运”追踪到新加坡。指出一个最直接受影响的环节，再解释后续影响。",
+      "sourceKeys": [
+        "singapore",
+        "image_red_sea_eia_2024"
+      ],
+      "evidenceChain": [
+        "红海安全风险上升",
+        "部分船舶改绕好望角",
+        "原定船期被打乱",
+        "集中到港与转运需求增加",
+        "港口拥堵影响后续航次"
+      ],
+      "images": [
+        "red-sea-eia-2024.svg"
+      ],
+      "imageCaptions": [
+        "对照苏伊士运河、曼德海峡和好望角的位置，追踪通往鹿特丹的两类路径。图为2024年6月商业航路示意，不表示本课上海—鹿特丹任务的精确航线或里程。"
+      ],
+      "imageCredits": [
+        {
+          "source": "U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=62263",
+          "license": "美国联邦机构公开材料；保留EIA署名及原图标识",
+          "licenseUrl": ""
+        }
+      ],
+      "imageDimensions": [
+        [
+          600,
+          285
+        ]
+      ]
+    },
+    {
+      "id": "grain",
+      "title": "2022—2023年黑海：一条航路连接粮田和餐桌",
+      "text": "2022年7月至2023年7月，黑海谷物倡议协调商船从乌克兰三个指定港口安全出运。联合国汇总：约3290万吨粮食等食品运往45个国家。这里统计的是倡议下的运输量，不是乌克兰全部粮食出口。",
+      "task": "连出“产粮区—出口港—土耳其海峡—进口地区”。如果粮食已经装船，但安全通行无法保障，哪一步先受阻，影响又会传给谁？",
+      "sourceKeys": [
+        "grain",
+        "grain_faq",
+        "grain_data",
+        "image_black_sea_un_2022"
+      ],
+      "evidenceChain": [
+        "产粮区组织货源",
+        "三个指定港口装船",
+        "协调检查与安全通行",
+        "经海峡进入其他海域",
+        "进口地区接收粮食"
+      ],
+      "images": [
+        "black-sea-un-2022.png"
+      ],
+      "imageCaptions": [
+        "这是2022年8月粮食倡议时期的通道图，显示敖德萨等三港口、黑海航运走廊与土耳其检查区。用于解释“港口—通道—协调机制”的联系，不作为现行航行指引。"
+      ],
+      "imageCredits": [
+        {
+          "source": "United Nations / OCHA / Joint Coordination Centre",
+          "url": "https://turkiye.un.org/en/196666-jcc-announces-new-shipping-route",
+          "license": "联合国公开资料引用；保留原图日期、署名与地图免责声明，未改绘地理内容",
+          "licenseUrl": ""
+        }
+      ],
+      "imageDimensions": [
+        [
+          1489,
+          2105
+        ]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "dimension": "空间连接",
+      "question": "想判断宫古海峡的空间连接作用，最先应在图上确认什么？",
+      "options": [
+        "东海经该海峡直接进入南海的通道位置",
+        "两侧海域及与东海—西太平洋航路的关系",
+        "大陆沿岸南北航线穿过台湾海峡的位置",
+        "海峡最深处与附近海沟的位置"
+      ],
+      "answer": 1,
+      "explanation": "先明确通道连接了哪里，才能进一步判断谁使用、怎样替代。",
+      "sourceKeys": [
+        "miyako"
+      ],
+      "stage": [
+        1,
+        4
+      ],
+      "concept": "海域连接",
+      "type": "证据判断",
+      "repeatPair": "pre-final-q1"
+    },
+    {
+      "id": "q2",
+      "dimension": "空间连接",
+      "question": "比较台湾海峡与吕宋海峡，哪一项问题最能体现空间连接的差别？",
+      "options": [
+        "哪条海峡最大水深更大、深水区范围更广",
+        "哪条海峡最窄处更窄、两岸距离更近",
+        "哪条海峡附近风浪更小、季节变化更弱",
+        "它们分别连接哪些海域、服务哪些方向的航线"
+      ],
+      "answer": 3,
+      "explanation": "台湾海峡连接东海与南海；吕宋海峡连接南海与西太平洋。位置差别带来航路关系的差别。",
+      "sourceKeys": [
+        "gebco"
+      ],
+      "stage": [
+        2
+      ],
+      "concept": "海域连接",
+      "type": "证据判断"
+    },
+    {
+      "id": "q3",
+      "dimension": "通航条件",
+      "question": "图中某海峡较深。判断一艘大型船能否安全通行，下一步最需要什么？",
+      "options": [
+        "具体航道水深、船舶吃水与通航条件",
+        "整条海峡的平均水深是否超过船舶吃水",
+        "海峡两岸最宽处能否容纳多艘船并行",
+        "海峡最深点是否足够深，再据此判断全程可通行"
+      ],
+      "answer": 0,
+      "explanation": "实际通行取决于航道条件与船舶要求是否匹配。区域整体较深只是其中一条信息。",
+      "sourceKeys": [
+        "shelf"
+      ],
+      "stage": [
+        1,
+        4
+      ],
+      "concept": "局部与整体",
+      "type": "证据判断",
+      "repeatPair": "pre-final-q3"
+    },
+    {
+      "id": "q4",
+      "dimension": "通航条件",
+      "question": "2023年巴拿马运河干旱对航运的主要影响链是：",
+      "options": [
+        "少雨→区域海平面下降→两端入海口水深不足",
+        "少雨→天然河道径流减少→以河床露出造成运河断流",
+        "少雨→湖泊蓄水承压→船闸运行与通行量受约束",
+        "少雨→蒸发量必然减少→湖泊蓄水增加、通行能力提高"
+      ],
+      "answer": 2,
+      "explanation": "船闸运行依赖淡水，把流域水文变化与运输能力联系起来，才能解释这个案例。",
+      "sourceKeys": [
+        "panama"
+      ],
+      "stage": [
+        3
+      ],
+      "concept": "水文与运输",
+      "type": "证据判断"
+    },
+    {
+      "id": "q5",
+      "dimension": "替代代价",
+      "question": "一条海峡有绕行路线，判断它的重要性时最有价值的下一步是：",
+      "options": [
+        "既然存在绕行路线，就认定原海峡的重要性很低",
+        "比较同一起讫港下绕行的航程、时间和组织成本",
+        "比较两条路线的总长度，即使所选起讫港不同",
+        "优先统计替代通道的数量，以数量多少直接判断替代难易"
+      ],
+      "answer": 1,
+      "explanation": "可替代程度包含能否替代和替代成本。起讫港相同，路线比较才对应同一个运输任务。",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        1,
+        4
+      ],
+      "concept": "可替代性",
+      "type": "证据判断",
+      "repeatPair": "pre-final-q5"
+    },
+    {
+      "id": "q6",
+      "dimension": "网络联系",
+      "question": "红海部分船舶改绕好望角后，新加坡仍发生拥堵。最合适的解释是：",
+      "options": [
+        "把绕行增加的海上航行时间，直接等同于在新加坡的等泊时间",
+        "红海的通行限制直接降低了新加坡港航道的水深",
+        "新加坡远离红海，拥堵应仅由本港货物需求变化解释",
+        "绕航打乱船期，船舶集中抵港增加了港口压力"
+      ],
+      "answer": 3,
+      "explanation": "网络中的影响可以沿船期和港口作业关系传播，距离远也可能受到影响。",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        3
+      ],
+      "concept": "网络影响传播",
+      "type": "证据判断"
+    },
+    {
+      "id": "q7",
+      "dimension": "网络联系",
+      "question": "黑海粮运案例中，最能说明通道价值的一组联系是：",
+      "options": [
+        "产粮区—出口港—海峡—进口地区",
+        "产粮区降水—粮食单产—总产量—出口潜力",
+        "海峡宽度—最大水深—允许船型—海峡重要性排序",
+        "出口港吞吐量—出口国贸易额—出口国经济规模"
+      ],
+      "answer": 0,
+      "explanation": "粮食供应依靠生产、集港、通航和进口等环节相接。海峡的作用要放进这条联系链中理解。",
+      "sourceKeys": [
+        "grain"
+      ],
+      "stage": [
+        3
+      ],
+      "concept": "运输联系链",
+      "type": "证据判断"
+    },
+    {
+      "id": "q8",
+      "dimension": "综合判断",
+      "question": "同伴说“甲海峡最窄，所以一定最重要”。你最有价值的追问是：",
+      "options": [
+        "能否按三条海峡最窄处的宽度，直接给重要性排序？",
+        "能否改用最大水深排序，水深最大的就一定最重要？",
+        "哪些航线依赖它？绕行代价和通航条件分别怎样？",
+        "只要找得到另一条出海通道，是否就能判断它不重要？"
+      ],
+      "answer": 2,
+      "explanation": "宽度属于自然条件。要形成重要性判断，还需比较空间连接、替代代价和网络联系。",
+      "sourceKeys": [
+        "gebco"
+      ],
+      "stage": [
+        1,
+        4
+      ],
+      "concept": "单因子判断",
+      "type": "证据判断",
+      "repeatPair": "pre-final-q8"
+    },
+    {
+      "id": "q9",
+      "dimension": "证据判断",
+      "question": "要比较两条海峡近期的船流，哪组资料最便于比较？",
+      "options": [
+        "甲海峡旺季一个月与乙海峡淡季一个月的过境船数",
+        "同一时段、同一船舶统计口径的过境记录",
+        "甲海峡货船的过境艘次与乙海峡所有船舶的过境艘次",
+        "甲海峡按通过次数统计的艘次与乙海峡去重后的船舶数"
+      ],
+      "answer": 1,
+      "explanation": "统一时段和统计口径，才能把数量差异解释为研究对象的差异。",
+      "sourceKeys": [],
+      "stage": [
+        2
+      ],
+      "concept": "统计可比性",
+      "type": "证据判断"
+    },
+    {
+      "id": "q10",
+      "dimension": "历史研究方法",
+      "question": "从胡焕庸《台湾與琉球》的研究组织中，本课最值得体验的做法是：",
+      "options": [
+        "先按海峡宽度确定战略价值，再选择吻合这一排序的材料",
+        "分别整理位置、地形与产业材料，最后以地名记忆检验学习",
+        "直接用今天的港口吞吐量和船流分布解释1945年的交通格局",
+        "把位置、自然条件、历史联系与现实问题联系起来论证"
+      ],
+      "answer": 3,
+      "explanation": "原著从位置、地形、产业和历史关系进入交通与国防问题。本课沿着多类证据共同支持判断的路径展开调查。",
+      "sourceKeys": [
+        "hu"
+      ],
+      "stage": [
+        2
+      ],
+      "concept": "区域联系",
+      "type": "证据判断"
+    },
+    {
+      "id": "q11",
+      "dimension": "替代代价",
+      "question": "上海至鹿特丹的航线若绕过红海—苏伊士通道，主要改经哪一处？",
+      "options": [
+        "好望角",
+        "巴拿马运河",
+        "白令海峡",
+        "马六甲海峡"
+      ],
+      "answer": 0,
+      "explanation": "船舶可从印度洋绕非洲南端进入大西洋，再驶向欧洲。路径改变会影响航程和船期。",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        3
+      ],
+      "concept": "绕行路线",
+      "type": "证据判断"
+    },
+    {
+      "id": "q12",
+      "dimension": "综合判断",
+      "question": "完成三海峡比较后，哪种结论最有解释力？",
+      "options": [
+        "按海峡最窄处由窄到宽排序，将宽度作为重要性的决定依据",
+        "按最大水深由深到浅排序，据此推定所有船型的最佳通道",
+        "指出各自连接作用，并用通航、替代成本和港口联系证据说明差别",
+        "将存在替代路线的海峡归为次要通道，不再比较绕行代价"
+      ],
+      "answer": 2,
+      "explanation": "有解释力的结论把具体海峡放入具体运输网络中，说明它通过什么机制发挥作用。",
+      "sourceKeys": [],
+      "stage": [
+        4
+      ],
+      "concept": "综合论证",
+      "type": "证据判断"
+    },
+    {
+      "id": "q13",
+      "dimension": "综合判断",
+      "question": "给三条海峡判断“重要性”之前，最需要先明确哪件事？",
+      "options": [
+        "统一为某一运输任务，说明起讫港、船型或所研究的联系",
+        "先找出最窄的海峡，将它作为所有任务的首选",
+        "把三个海峡的面积加在一起，比较其总规模",
+        "选择网上介绍最多的一条，避免研究对象不同"
+      ],
+      "answer": 0,
+      "explanation": "重要性总是相对于某种联系和任务而言。先说清研究条件，后面的证据才有共同对象。",
+      "concept": "判断对象",
+      "type": "初始判断",
+      "sourceKeys": [],
+      "stage": [
+        1
+      ]
+    },
+    {
+      "id": "q14",
+      "dimension": "证据判断",
+      "question": "两幅局部图大小相同，但比例尺不同。直接比较图上两条海峡的宽窄会怎样？",
+      "options": [
+        "地图越清晰的海峡就越宽",
+        "图上长度相同就说明实际宽度相同",
+        "先统一比例尺或按比例尺换算，才能比较实际宽度",
+        "只要都标了指北针，就可以直接比较"
+      ],
+      "answer": 2,
+      "explanation": "显示框相同不代表尺度相同。先按比例尺比较，再讨论实际差异。",
+      "concept": "地图尺度",
+      "type": "读图判断",
+      "sourceKeys": [],
+      "stage": [
+        1
+      ]
+    },
+    {
+      "id": "q15",
+      "dimension": "空间连接",
+      "question": "一艘船要从南海驶向西太平洋。诊断吕宋海峡时，最直接有用的一项图上证据是：",
+      "options": [
+        "该海峡附近岛屿的总数",
+        "海峡位于台湾与吕宋岛之间，连接南海与西太平洋",
+        "上海港的年吞吐量",
+        "琉球群岛各岛的降水量"
+      ],
+      "answer": 1,
+      "explanation": "先确认通道连接的海域，再核查具体航线和船舶条件。",
+      "concept": "海域连接",
+      "type": "读图判断",
+      "sourceKeys": [
+        "gebco"
+      ],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q16",
+      "dimension": "通航条件",
+      "question": "区域图显示某海峡最深处很深，但拟航行路线上的一段较浅。判断通航时应优先采用：",
+      "options": [
+        "全海峡最大水深",
+        "全海峡平均水深",
+        "地图上颜色最深区域的水深",
+        "拟航道沿线限制水深，并与船舶吃水比较"
+      ],
+      "answer": 3,
+      "explanation": "船舶必须通过整条航道；远处的深水不能消除拟航道上的浅段限制。",
+      "concept": "局部与整体",
+      "type": "机制判断",
+      "sourceKeys": [
+        "shelf"
+      ],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q17",
+      "dimension": "通航条件",
+      "question": "两条候选航道的水深都满足船舶要求。接下来哪组资料最能帮助比较实际通行条件？",
+      "options": [
+        "风浪、流速、航道组织与当时通航通知",
+        "两条海峡的最大水深排名",
+        "只统计海峡周围岛屿数量",
+        "只比较各自名称的历史长短"
+      ],
+      "answer": 0,
+      "explanation": "水深合适之后，仍要考虑影响航行操作的动态条件与管理安排。",
+      "concept": "多条件通航",
+      "type": "机制判断",
+      "sourceKeys": [],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q18",
+      "dimension": "历史研究方法",
+      "question": "原著第1页比较台湾东西两侧水深。仅凭这段材料，可以直接支持哪项判断？",
+      "options": [
+        "2026年所有大型船都应走台湾东侧",
+        "今天的航运量东侧一定大于西侧",
+        "作者注意到了台湾两侧海底条件的差别",
+        "原著已比较了今天所有替代路线的成本"
+      ],
+      "answer": 2,
+      "explanation": "这段史料能证明作者如何观察和比较。今天的航道与运输量还需现代资料。",
+      "concept": "史料边界",
+      "type": "证据判断",
+      "sourceKeys": [
+        "hu"
+      ],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q19",
+      "dimension": "历史研究方法",
+      "question": "原著从位置、地形写到产业、交通和国防。把这种研究做法用于本组诊断，最合适的是：",
+      "options": [
+        "先背出地名，再直接写海峡重要",
+        "用1945年的结论替代今天的航运调查",
+        "只保留自然地理信息，删除港口联系",
+        "将自然条件与具体运输联系起来，说明判断的依据"
+      ],
+      "answer": 3,
+      "explanation": "自然条件影响通行，区域联系说明谁依赖通道。两类证据要共同进入判断。",
+      "concept": "区域联系",
+      "type": "方法迁移",
+      "sourceKeys": [
+        "hu"
+      ],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q20",
+      "dimension": "替代代价",
+      "question": "本组发现一条替代路线，能连通同样的出发港和目的港。还缺哪项证据才能判断“替代容易”？",
+      "options": [
+        "替代路线名称是否常见",
+        "绕行时间、能否适用该船型及港口衔接安排",
+        "附近岛屿的总面积",
+        "地图上的路线颜色是否醒目"
+      ],
+      "answer": 1,
+      "explanation": "有路线只是第一步。成本、船型和运输组织决定它能否成为实际替代。",
+      "concept": "可替代性",
+      "type": "证据判断",
+      "sourceKeys": [],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q21",
+      "dimension": "综合判断",
+      "question": "小组诊断中，哪句话最适合接着寻找证据检验？",
+      "options": [
+        "对给定东海—西太平洋航线，宫古海峡的重要性需要由连接作用和替代代价共同解释",
+        "宫古海峡很有名，所以所有航运都依赖它",
+        "三条海峡都很重要，无法再提出具体问题",
+        "海峡水越深，任何情况下价值都越高"
+      ],
+      "answer": 0,
+      "explanation": "明确运输关系和判断维度，才知道接下来应查哪类地图、航线或数据。",
+      "concept": "可检验判断",
+      "type": "论证设计",
+      "sourceKeys": [],
+      "stage": [
+        2
+      ]
+    },
+    {
+      "id": "q22",
+      "dimension": "通航条件",
+      "question": "巴拿马运河2023年旱情期间，最能解释“海上运输也受陆地水文影响”的证据是：",
+      "options": [
+        "海水的盐度随季节变化",
+        "远洋船必须在海面航行",
+        "船闸运行依赖流域湖泊提供淡水",
+        "运河两侧的海岸长度不同"
+      ],
+      "answer": 2,
+      "explanation": "把流域降水、蓄水和船闸用水联系起来，才解释了旱情为什么影响过船。",
+      "concept": "水文与运输",
+      "type": "机制判断",
+      "sourceKeys": [
+        "panama"
+      ],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q23",
+      "dimension": "证据判断",
+      "question": "资料写新加坡2024年5月平均等泊2—3天。下面哪句话保留了这个数据的适用范围？",
+      "options": [
+        "2024年5月，新加坡港平均等泊约2—3天",
+        "所有绕行好望角的船，每次都多等2—3天",
+        "新加坡港任何月份都平均等泊2—3天",
+        "好望角绕航本身只增加2—3天航程"
+      ],
+      "answer": 0,
+      "explanation": "时间、地点和指标必须一起保留。等泊时间与绕航时间是不同指标。",
+      "concept": "数据适用范围",
+      "type": "证据判断",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q24",
+      "dimension": "证据判断",
+      "question": "“约3290万吨、45个国家”是黑海谷物倡议的汇总数据。最准确的读法是：",
+      "options": [
+        "乌克兰2023年所有粮食产量为3290万吨",
+        "45个国家只能通过黑海得到粮食",
+        "2022—2023年世界粮食贸易总量为3290万吨",
+        "该倡议下运输的粮食等食品约3290万吨，运往45国"
+      ],
+      "answer": 3,
+      "explanation": "统计对象是倡议下的运输，不能扩展为全部产量、全部出口或唯一供应来源。",
+      "concept": "统计对象",
+      "type": "证据判断",
+      "sourceKeys": [
+        "grain",
+        "grain_data"
+      ],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q25",
+      "dimension": "空间连接",
+      "question": "从印度洋绕好望角前往鹿特丹，接下来主要进入哪一大洋？",
+      "options": [
+        "太平洋",
+        "大西洋",
+        "北冰洋",
+        "仍然回到印度洋"
+      ],
+      "answer": 1,
+      "explanation": "好望角位于非洲南端，绕行后沿大西洋航向欧洲，再进入北海。",
+      "concept": "绕行空间顺序",
+      "type": "读图判断",
+      "sourceKeys": [],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q26",
+      "dimension": "替代代价",
+      "question": "课堂假设：两条路线起讫港相同，绕行多3600海里，平均航速15节且不停航。只计算航行，约多几天？",
+      "options": [
+        "2天",
+        "5天",
+        "10天",
+        "15天"
+      ],
+      "answer": 2,
+      "explanation": "15节即每小时15海里；3600÷15÷24＝10天。这是题设估算，不是上海—鹿特丹真实新增航程。",
+      "concept": "距离航时换算",
+      "type": "条件推理",
+      "sourceKeys": [],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q27",
+      "dimension": "网络联系",
+      "question": "绕航后多艘船集中抵港。若码头短时间内无法增加处理能力，最可能先出现的是：",
+      "options": [
+        "泊位或装卸等待增加，随后影响转运衔接",
+        "港口所在海域立即变浅",
+        "所有货物的产地同时减产",
+        "原航线上的海峡因此永久失去价值"
+      ],
+      "answer": 0,
+      "explanation": "集中到港首先增加港口作业压力，再通过转运和后续船期传递。",
+      "concept": "网络影响传播",
+      "type": "机制判断",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q28",
+      "dimension": "AI信息使用",
+      "question": "AI回答“这条海峡日均过船200艘”，没有给出日期和来源。你的下一步应是：",
+      "options": [
+        "把数字写进结论，标注“来自AI”即可",
+        "让AI把这段话改得更有说服力",
+        "与另一段无来源的AI回答取平均值",
+        "查找原始统计，核对时段、船型和统计口径后再使用"
+      ],
+      "answer": 3,
+      "explanation": "AI给出的数字是待核查线索。能追溯到原始资料，才知道它实际说明什么。",
+      "concept": "AI来源核查",
+      "type": "证据判断",
+      "sourceKeys": [],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q29",
+      "dimension": "网络联系",
+      "question": "同伴用“存在替代路线”证明红海风险不会影响远处港口。哪条证据最能检验这个结论？",
+      "options": [
+        "替代路线沿岸国家的数量",
+        "改道后的到港时间分布、等泊时间与转运情况",
+        "全球海洋总面积",
+        "一张没有时间标注的港口照片"
+      ],
+      "answer": 1,
+      "explanation": "结论涉及网络影响，检验就要追踪船期、到港和港口作业，而不只是看线是否连通。",
+      "concept": "主张证据匹配",
+      "type": "交叉质询",
+      "sourceKeys": [
+        "singapore"
+      ],
+      "stage": [
+        3
+      ]
+    },
+    {
+      "id": "q30",
+      "dimension": "综合判断",
+      "question": "最终诊断要解释“本组海峡为何重要”。哪种写法最充分？",
+      "options": [
+        "只写它很重要，并附上一张漂亮地图",
+        "把四项标准逐字抄一遍，不说明本组情况",
+        "说明服务的航线，结合通航、绕行与港口联系，逐项引用证据",
+        "只写最深处水深，省去其他条件"
+      ],
+      "answer": 2,
+      "explanation": "结论要把研究对象、作用机制和具体证据连接起来。地图不是装饰，应指出它支持了哪句话。",
+      "concept": "结论证据对应",
+      "type": "最终判断",
+      "sourceKeys": [],
+      "stage": [
+        4
+      ]
+    },
+    {
+      "id": "q31",
+      "dimension": "综合判断",
+      "question": "如果更换起讫港后，三条海峡的相对作用发生变化，最合理的解释是：",
+      "options": [
+        "海峡的地理位置一定发生了移动",
+        "原来所有地图和史料都失效了",
+        "重要性只能由水深决定，与运输任务无关",
+        "运输任务改变了所依赖的连接和替代路线，需重新比较"
+      ],
+      "answer": 3,
+      "explanation": "位置不变，所服务的联系可以不同。判断要随着问题条件调整。",
+      "concept": "情境依赖",
+      "type": "迁移判断",
+      "sourceKeys": [],
+      "stage": [
+        4
+      ]
+    },
+    {
+      "id": "q32",
+      "dimension": "AI信息使用",
+      "question": "你的初判与AI建议不同。怎样处理最符合这节课的研究方法？",
+      "options": [
+        "直接采用AI建议，因为它表达更完整",
+        "把双方结论对应到具体地图与资料，核查证据后自行决定",
+        "保留初判并删除所有不同意见",
+        "让AI再生成一个折中结论，不必读材料"
+      ],
+      "answer": 1,
+      "explanation": "判断依据是可核查的证据。可以接受、修订或保留原判断，但要自己说明证据怎样支持它。",
+      "concept": "自主判断",
+      "type": "方法迁移",
+      "sourceKeys": [],
+      "stage": [
+        4
+      ]
+    }
+  ],
+  "route": {
+    "title": "上海—鹿特丹：同一批货物，两条路线",
+    "intro": "同一批货物从上海运往鹿特丹。先在图上找通道，再填写常规线和红海受阻时的绕行线。",
+    "normal": "上海 → 东海 → 台湾海峡（本题给定路线）→ 南海 → 马六甲海峡 → 印度洋 → 曼德海峡 → 红海 → 苏伊士运河 → 地中海 → 直布罗陀海峡 → 大西洋 → 北海 → 鹿特丹",
+    "reroute": "上海 → 东海 → 台湾海峡（本题给定路线）→ 南海 → 马六甲海峡 → 印度洋 → 好望角 → 大西洋 → 北海 → 鹿特丹",
+    "blanks": [
+      {
+        "question": "绕行路线主要经过非洲南端的哪一处？",
+        "answer": "好望角"
+      },
+      {
+        "question": "绕行后从印度洋进入哪一大洋？",
+        "answer": "大西洋"
+      },
+      {
+        "question": "原路线中，位于红海北端、连接地中海的人工水道是什么？",
+        "answer": "苏伊士运河"
+      },
+      {
+        "question": "本题常规线经过几个列出的海峡或运河？",
+        "answer": "5"
+      },
+      {
+        "question": "本题绕行线经过几个列出的海峡或运河？",
+        "answer": "2"
+      }
+    ],
+    "discussion": "起讫港不变，比较绕行新增的航程、航时及港口衔接。选择一项，用地图和案例说明它怎样影响运输。",
+    "distanceNote": "不使用未核验的上海—鹿特丹固定航程。若补充UNCTAD的10000/13000海里、31/41天，须明确写深圳—鹿特丹，不能换成上海。",
+    "countTask": "分别数出本题给定常规线与绕行线中的海峡、运河；好望角是岬角，不计入海峡或运河。",
+    "countAnswer": {
+      "normal": 5,
+      "reroute": 2
+    },
+    "countNote": "常规线计台湾海峡、马六甲海峡、曼德海峡、苏伊士运河、直布罗陀海峡；绕行线计台湾海峡、马六甲海峡。此为本题给定路线，不代表所有上海—鹿特丹航次。"
+  },
+  "crossExamination": {
+    "title": "先读同伴结论，再检查它的证据",
+    "steps": [
+      "选择另一研究对象的一份已提交诊断，看清对方具体结论。",
+      "指出对方哪一句结论需要检查，引用对应的地图或资料。",
+      "选择一个角度追问：证据是否匹配？还有其他条件吗？换条航线还成立吗？",
+      "将检验结果用于本组最终判断。"
+    ],
+    "prompts": [
+      "对方说的“重要”是对哪条航线、哪类货物而言？",
+      "这张地图能支持位置判断，能否同时支持船流多少？",
+      "如果改换起讫港或船型，这条结论还成立吗？"
+    ]
+  },
+  "sources": {
+    "hu": "https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot05701",
+    "hu_ecnu": "https://www.ecnu.edu.cn/info/1426/71132.htm",
+    "panama": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+    "singapore": "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-global-shipping-capacity-and-preparedness-arising-from-red-sea-disruptions-and-container-space-demand/",
+    "grain": "https://www.un.org/en/black-sea-grain-initiative/achievements",
+    "grain_faq": "https://www.un.org/en/black-sea-grain-initiative/faq",
+    "unctad": "https://unctad.org/system/files/official-document/rmt2024_en.pdf",
+    "shelf": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-floor-features",
+    "gebco": "https://gis.ccom.unh.edu/server/rest/services/GEBCO2023/GEBCO_2023_Bathymetry_BlueGreen_DRA_GCS/MapServer",
+    "luzon": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10085979/",
+    "miyako": "https://www.nids.mod.go.jp/english/publication/east-asian/pdf/2011/east-asian_e2011_04.pdf",
+    "grain_data": "https://www.un.org/sites/un2.un.org/files/bsgi_facts_and_figures_final.pdf",
+    "image_panama_2023_nasa": "https://science.nasa.gov/earth/earth-observatory/panama-canal-traffic-backup-151778/",
+    "image_panama_esa_radar": "https://www.esa.int/ESA_Multimedia/Images/2023/10/Earth_from_Space_Panama_Canal",
+    "esa_license": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "image_red_sea_eia_2024": "https://www.eia.gov/todayinenergy/detail.php?id=62263",
+    "image_black_sea_un_2022": "https://turkiye.un.org/en/196666-jcc-announces-new-shipping-route"
+  },
+  "version": "R70",
+  "lessonTitle": "一条海峡，何以牵动一片海？",
+  "lessonMission": "三个研究组分别诊断台湾海峡、宫古海峡、吕宋海峡。用空间连接、通航条件、替代代价、网络联系四类证据，说明各自的重要性。",
+  "sourceLabels": {
+    "hu": "1945年《台湾與琉球》原著｜琉球大学附属图书馆",
+    "hu_ecnu": "胡焕庸学术研究｜华东师范大学",
+    "panama": "2023年12月通行安排公告｜巴拿马运河管理局",
+    "singapore": "2024年8月国会答复｜新加坡交通部",
+    "grain": "2022—2023年黑海谷物倡议总结｜联合国",
+    "grain_faq": "黑海谷物倡议常见问题｜联合国",
+    "grain_data": "黑海谷物倡议最终数据图表｜联合国",
+    "unctad": "2024年海运述评｜联合国贸发会议",
+    "shelf": "海底地形基础｜NOAA",
+    "gebco": "GEBCO 2023海底地形服务",
+    "luzon": "吕宋海峡水交换相关研究",
+    "miyako": "东亚区域研究中的宫古海峡资料",
+    "image_panama_2023_nasa": "NASA Earth Observatory / Wanmei Liang；USGS Landsat 8｜2023-08-18",
+    "image_panama_esa_radar": "Contains modified Copernicus Sentinel data (2020–22), processed by ESA｜数据2020—2022；发布2023-10-20",
+    "esa_license": "ESA图像许可：CC BY-SA 3.0 IGO",
+    "image_red_sea_eia_2024": "U.S. Energy Information Administration (EIA)｜2024-06-11",
+    "image_black_sea_un_2022": "United Nations / OCHA / Joint Coordination Centre｜2022-08-25有效"
+  },
+  "quizPlan": [
+    {
+      "stage": 1,
+      "phase": "pre",
+      "title": "先作判断｜6题",
+      "ids": [
+        "q1",
+        "q3",
+        "q5",
+        "q8",
+        "q13",
+        "q14"
+      ]
+    },
+    {
+      "stage": 2,
+      "phase": "diagnosis",
+      "title": "边读图边诊断｜10题",
+      "ids": [
+        "q2",
+        "q9",
+        "q10",
+        "q15",
+        "q16",
+        "q17",
+        "q18",
+        "q19",
+        "q20",
+        "q21"
+      ]
+    },
+    {
+      "stage": 3,
+      "phase": "post",
+      "title": "用案例检验证据｜12题",
+      "ids": [
+        "q4",
+        "q6",
+        "q7",
+        "q11",
+        "q22",
+        "q23",
+        "q24",
+        "q25",
+        "q26",
+        "q27",
+        "q28",
+        "q29"
+      ]
+    },
+    {
+      "stage": 4,
+      "phase": "final",
+      "title": "回看初判，再作判断｜8题",
+      "ids": [
+        "q1",
+        "q3",
+        "q5",
+        "q8",
+        "q12",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    }
+  ],
+  "quizGuide": {
+    "uniqueQuestions": 32,
+    "totalResponses": 36,
+    "repeatedIds": [
+      "q1",
+      "q3",
+      "q5",
+      "q8"
+    ],
+    "feedbackRule": "初判与最终阶段先独立作答，最终提交后再显示反馈；中间阶段可查看解析。",
+    "analysisNote": "首次选择、每次修改与提交快照分别保留。前后题变化用于描述本课判断变化，不单独据此推定教学因果效果。"
+  },
+  "sourceVerification": {
+    "checkedOn": "2026-11-07",
+    "huPagesRead": [
+      "第1页",
+      "第64—65页",
+      "附图八、九"
+    ],
+    "note": "案例采用事件发生当年的资料；地图与原著阅读区分现代示意和历史材料。",
+    "urlsVerified": [
+      "https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot05701",
+      "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+      "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-global-shipping-capacity-and-preparedness-arising-from-red-sea-disruptions-and-container-space-demand/",
+      "https://www.un.org/en/black-sea-grain-initiative/achievements",
+      "https://www.un.org/sites/un2.un.org/files/bsgi_facts_and_figures_final.pdf"
+    ]
+  },
+  "quizBlocks": [
+    {
+      "host": "l8-prequiz",
+      "phase": "pre",
+      "title": "先作判断｜6题",
+      "ids": [
+        "q1",
+        "q3",
+        "q5",
+        "q8",
+        "q13",
+        "q14"
+      ]
+    },
+    {
+      "host": "l8-diagnosis-quiz-a",
+      "phase": "diagnosis",
+      "title": "读图核对｜连接与通航",
+      "ids": [
+        "q2",
+        "q15",
+        "q16",
+        "q17"
+      ]
+    },
+    {
+      "host": "l8-diagnosis-quiz-b",
+      "phase": "diagnosis",
+      "title": "原著读懂了吗？｜从证据到判断",
+      "ids": [
+        "q10",
+        "q18",
+        "q19"
+      ]
+    },
+    {
+      "host": "l8-diagnosis-quiz-c",
+      "phase": "diagnosis",
+      "title": "讨论后再查一遍｜资料与结论",
+      "ids": [
+        "q9",
+        "q20",
+        "q21"
+      ]
+    },
+    {
+      "host": "l8-case-quiz-panama",
+      "phase": "post",
+      "title": "巴拿马｜少雨怎样影响海运？",
+      "ids": [
+        "q4",
+        "q22"
+      ]
+    },
+    {
+      "host": "l8-case-quiz-redsea",
+      "phase": "post",
+      "title": "红海与新加坡｜绕行的影响传到哪里？",
+      "ids": [
+        "q6",
+        "q23",
+        "q27",
+        "q29"
+      ]
+    },
+    {
+      "host": "l8-case-quiz-grain",
+      "phase": "post",
+      "title": "黑海粮运｜通道连接了谁？",
+      "ids": [
+        "q7",
+        "q24"
+      ]
+    },
+    {
+      "host": "l8-postquiz",
+      "phase": "post",
+      "title": "路线与证据核验｜读图、计算、查来源",
+      "ids": [
+        "q11",
+        "q25",
+        "q26",
+        "q28"
+      ]
+    },
+    {
+      "host": "l8-finalquiz",
+      "phase": "final",
+      "title": "回看初判，再作判断｜8题",
+      "ids": [
+        "q1",
+        "q3",
+        "q5",
+        "q8",
+        "q12",
+        "q30",
+        "q31",
+        "q32"
+      ]
+    }
+  ]
+}

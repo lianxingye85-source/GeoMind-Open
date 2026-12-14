@@ -1,0 +1,62 @@
+/* Cine30 archive: one complete case per page; original permission-controlled nodes. */
+html.ui29-ready #case45CatalogHeader {height:72px!important;box-sizing:border-box;padding:12px clamp(20px,3.4vw,56px)!important;background:#102322!important;border-bottom:1px solid rgba(192,176,132,.22)!important;position:relative;z-index:5;box-shadow:none!important}
+html.ui29-ready #case45CatalogHeader .case45-brand {font:550 18px/1.5 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:.08em}
+html.ui29-ready #case45CatalogHeader p {font:13px/1.6 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:.03em;color:#b3c0b6}
+html.ui29-ready #case45CatalogHeader button {background:transparent!important;color:#e9e4d6!important;border:1px solid #687562!important;border-radius:5px;font-size:13px;padding:7px 12px}
+html.tsb-v3.ui29-ready #courseHub>#ui29CatalogScene:not(#case45CatalogHeader):not(#case45Catalog) {display:block!important}
+#ui29CatalogScene {height:calc(100dvh - 72px);height:calc(100vh - 72px);position:relative;perspective:2000px;perspective-origin:50% 50%;overflow:hidden;background:#0b1718;isolation:isolate;touch-action:pan-x;cursor:grab}
+@supports(height:100dvh){#ui29CatalogScene{height:calc(100dvh - 72px)}}
+#ui29CatalogScene.ui29-dragging {cursor:grabbing;user-select:none}
+#ui29CatalogScene #case45Catalog {position:relative;height:100%!important;width:100%;overflow:visible!important;scroll-snap-type:none!important;scroll-behavior:auto!important;transform-style:preserve-3d;outline:none}
+#ui29CatalogScene.ui29-moving #case45Catalog {will-change:transform}
+#ui29CatalogScene .case45-course {position:absolute!important;inset:0;width:100%;height:100%!important;min-height:0!important;backface-visibility:hidden;transform-style:flat;isolation:isolate;align-items:center;padding:clamp(24px,4vw,64px) clamp(66px,7vw,112px) 92px clamp(28px,7vw,112px)!important;background:#142824;overflow:hidden;pointer-events:none}
+#ui29CatalogScene .case45-course.ui29-current {pointer-events:auto}
+#ui29CatalogScene .case45-course:after {background:linear-gradient(90deg,rgba(6,20,19,.94) 0%,rgba(8,24,22,.84) 30%,rgba(6,20,19,.34) 69%,rgba(4,17,18,.15)),linear-gradient(0deg,rgba(6,20,19,.88),transparent 42%)!important;z-index:0;pointer-events:none}
+#ui29CatalogScene .case45-cover {z-index:-1!important;object-position:center;filter:saturate(.74) contrast(1.04)!important;transform:none!important;transition:none!important}
+#ui29CatalogScene .case45-course:before {content:"";position:absolute;left:clamp(28px,7vw,112px);top:clamp(25px,5vh,54px);width:64px;height:2px;background:#ac9770;z-index:1;pointer-events:none}
+#ui29CatalogScene .case45-course-copy {position:relative;z-index:2;width:min(67vw,760px);max-width:760px;max-height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#909c81 transparent;padding:16px 14px 16px 0;box-sizing:border-box;user-select:text;cursor:auto;touch-action:pan-y}
+#ui29CatalogScene .case45-case-code {font:500 12px/1.75 Georgia,serif;letter-spacing:.18em;color:#cfb987;display:flex;gap:18px;align-items:center;border:0!important;padding:0!important}
+#ui29CatalogScene .case45-case-code span {font:13px/1.75 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:.04em;color:#c6cdbf}
+#ui29CatalogScene .case45-course h2 {font:500 var(--type-display)/1.25 KaiTi,STKaiti,serif!important;letter-spacing:.035em;color:#fff6de!important;text-shadow:none!important;text-wrap:balance;margin:24px 0!important}
+#ui29CatalogScene .case45-course p {font:400 clamp(16px,1.18vw,18px)/1.9 system-ui,"Microsoft YaHei",sans-serif!important;color:#e2e6d9!important;max-width:620px;margin:18px 0!important}
+#ui29CatalogScene .case45-tags {gap:9px}
+#ui29CatalogScene .case45-tags span {font-size:12px!important;letter-spacing:.03em;background:rgba(177,180,143,.06)!important;border-color:rgba(213,202,161,.23)!important;color:#cbd0be!important;border-radius:3px;padding:5px 10px}
+#ui29CatalogScene .case45-course-foot {gap:20px;flex-wrap:wrap;margin-top:32px}
+#ui29CatalogScene .case45-button {border-radius:5px!important;background:#d3c39e!important;border:1px solid #e3d7b8!important;color:#1e3b2d!important;font-size:15px!important;padding:12px 20px!important;box-shadow:none!important;min-height:46px}
+#ui29CatalogScene .case45-button.secondary {background:rgba(17,41,34,.85)!important;color:#d3ceb8!important;border-color:#788069!important}
+#ui29CatalogScene .case45-progress {color:#c2cbbe!important;font-size:13px!important;line-height:1.7}
+#ui29CatalogScene .case45-progress-track {background:rgba(223,225,193,.16);height:2px;margin-top:8px}
+#ui29CatalogScene .case45-progress-track i {background:#bbaa7e}
+#ui29CatalogScene .case45-scroll-hint {display:none!important}
+#ui29CatalogScene .is-closed {background:#102523!important}
+#ui29CatalogScene .is-closed:after {background:url('/assets/upgrade32/ink.svg')!important;opacity:.3}
+#ui29CatalogScene .case45-closed-mark {color:#bbaa81;opacity:.55;font-size:80px}
+#ui29CatalogScene .is-closed h2 {font-size:clamp(32px,3.4vw,54px)!important;color:#dedbca!important}
+#ui29CatalogControls {position:absolute;z-index:4;inset:auto 0 0;min-height:68px;box-sizing:border-box;display:flex;align-items:center;gap:10px;padding:12px clamp(20px,7vw,112px);color:#d5d2bc;background:rgba(9,26,24,.97);border-top:1px solid rgba(186,174,134,.2);font-size:13px;cursor:default}
+#ui29CatalogControls button {background:transparent;border:1px solid #61715b;color:#e0e0cb;border-radius:5px;min-height:38px;padding:7px 12px;cursor:pointer;font-size:13px;touch-action:manipulation;transition:background-color 120ms ease}
+#ui29CatalogControls button:disabled {opacity:.4}
+#ui29CatalogControls button:active:not(:disabled) {transform:scale(.98)}
+@media(hover:hover) and (pointer:fine){#ui29CatalogControls button:hover:not(:disabled){background:#294438;border-color:#a6a782}}
+#ui29CatalogCounter {font:17px/1.5 Georgia,serif;font-variant-numeric:tabular-nums;min-width:72px;color:#d9d1b7}
+#ui29CatalogHint {flex:1;color:#a8b5a7;letter-spacing:.035em;font-size:12px}
+#ui29CatalogRail {position:absolute;z-index:4;right:20px;top:50%;transform:translateY(-58%);display:grid;gap:5px;cursor:default}
+#ui29CatalogRail button {width:36px;height:32px;padding:0;border:1px solid transparent;border-radius:4px;background:rgba(8,27,23,.75);color:#b8c6b5;font:12px Georgia,serif;cursor:pointer;touch-action:manipulation;transition:background-color var(--motion-fast),border-color var(--motion-fast),color var(--motion-fast)}
+#ui29CatalogRail button[aria-current="true"] {border-color:#cab680;background:#c4b58e;color:#19392c}
+#ui29CatalogScene.ui29-reduced {perspective:none;cursor:default}
+#ui29CatalogScene.ui29-reduced #case45Catalog {transform:none!important;will-change:auto}
+#ui29CatalogScene.ui29-reduced .case45-course {transform:none!important;display:none!important;opacity:0}
+#ui29CatalogScene.ui29-reduced .case45-course.ui29-current {display:flex!important;opacity:1}
+@media(max-width:900px){html.ui29-ready #case45CatalogHeader p{display:none}#ui29CatalogScene .case45-course{padding-left:32px!important}#ui29CatalogScene .case45-course:before{left:32px}#ui29CatalogScene .case45-course-copy{width:min(80vw,660px)}#ui29CatalogControls{padding-left:24px;padding-right:24px}#ui29CatalogHint{font-size:11px}}
+@media(max-width:620px){html.ui29-ready #case45CatalogHeader{padding:10px 16px!important}html.ui29-ready #case45CatalogHeader .case45-brand{font-size:14px;letter-spacing:0}html.ui29-ready #case45CatalogHeader button{font-size:12px;padding:6px 8px}#ui29CatalogScene .case45-course{padding:26px 64px 96px 22px!important}#ui29CatalogScene .case45-course-copy{width:100%;max-width:none;padding-right:0}#ui29CatalogScene .case45-course h2{font-size:32px!important;margin:18px 0!important}#ui29CatalogScene .case45-course p{font-size:16px!important;line-height:1.75!important}#ui29CatalogScene .case45-course:before{left:22px;top:20px}#ui29CatalogScene .case45-course:after{background:linear-gradient(90deg,rgba(6,21,19,.94),rgba(7,25,22,.62)),linear-gradient(0deg,rgba(6,20,19,.9),transparent)!important}#ui29CatalogControls{padding:11px 14px;gap:7px}#ui29CatalogHint{display:none}#ui29CatalogCounter{flex:1;font-size:15px;min-width:55px}#ui29CatalogControls button{padding:7px 8px;font-size:12px}#ui29CatalogRail{right:12px}#ui29CatalogRail button{width:30px;height:30px}#ui29CatalogScene .case45-course-foot{margin-top:20px;gap:15px}#ui29CatalogScene .case45-tags{display:none}}
+@media(max-height:650px){#ui29CatalogScene .case45-course h2{font-size:32px!important;margin:12px 0!important}#ui29CatalogScene .case45-course p{font-size:16px!important;line-height:1.7!important;margin:10px 0!important}#ui29CatalogScene .case45-course-foot{margin-top:15px}#ui29CatalogScene .case45-tags{display:none}#ui29CatalogRail{gap:2px}#ui29CatalogRail button{height:28px}#ui29CatalogScene .case45-course:before{display:none}}
+@media(prefers-reduced-transparency:reduce){#ui29CatalogControls{background:#0d2420}#ui29CatalogScene .case45-course:after{background:linear-gradient(90deg,#102623 0%,rgba(16,38,35,.95) 52%,rgba(16,38,35,.35))!important}}
+@media(prefers-contrast:more){#ui29CatalogRail button{border-color:#c6bb8c}#ui29CatalogScene .case45-course p{color:white!important}}
+/* Explicitly respect the business layer's teacher-only header visibility. */
+html.ui29-ready #case45CatalogHeader button[hidden] {display:none!important}
+
+/* Click31: expose only the original, settled course on an unrotated plane. */
+#ui29CatalogScene.ui31-resting {perspective:none}
+#ui29CatalogScene.ui31-resting #case45Catalog {transform:none!important;transform-style:flat;will-change:auto}
+#ui29CatalogScene.ui31-resting .case45-course {transform:none!important;display:none!important}
+#ui29CatalogScene.ui31-resting .case45-course.ui29-current {display:flex!important;pointer-events:auto}
+#ui29CatalogScene.ui31-resting .case45-course-copy {transform:none!important}

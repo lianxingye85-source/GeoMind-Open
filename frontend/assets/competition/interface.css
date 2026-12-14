@@ -1,0 +1,411 @@
+/* The welcome screen, archive and dispatch desk share the original ink and paper palette. */
+:root {
+  --gm-ink: #173c34;
+  --gm-deep: #102d29;
+  --gm-brass: #c7ad73;
+  --gm-cream: #f5efdf;
+  --gm-border: #cfc7ac;
+  --gm-reading: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --gm-title: "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+}
+html body :is(button,select,a,summary):focus-visible {
+  outline: 3px solid #dcac50 !important;
+  outline-offset: 2px;
+}
+:is(#loginScreen,#courseHub,#page-teacher,#case43Bar,#case43Axis,#tsbTeacherNavV41,.competition-dialog) button {
+  cursor:pointer;
+  transition: background-color .16s, color .16s, border-color .16s, box-shadow .16s, filter .16s;
+}
+:is(#loginScreen,#courseHub,#page-teacher,#case43Bar,#case43Axis,#tsbTeacherNavV41,.competition-dialog) button:disabled {
+  cursor:not-allowed;
+  opacity:.58;
+}
+:is(#loginScreen,#page-teacher,.competition-dialog) button[aria-busy=true] {
+  cursor:progress;
+  opacity:.78;
+}
+@media (hover:hover) {
+  :is(#loginScreen,#page-teacher,#case43Bar,#case43Rail,.competition-dialog) button:enabled:hover {filter:brightness(1.1);box-shadow:inset 0 0 0 1px var(--gm-brass)}
+}
+:is(#loginScreen,#courseHub,#page-teacher,#case43Bar,#case43Axis,#tsbTeacherNavV41,.competition-dialog) button:enabled:active {filter:brightness(.86)}
+
+/* Give the role card and the archive quote separate, stable space on short screens. */
+html.tsb-v3 #loginScreen.login-shell:not(.hidden) {
+  background:#0a1b1a !important;
+  grid-template-columns:minmax(0,1fr) clamp(392px,32vw,508px) !important;
+  min-height:100dvh;
+  height:100dvh;
+  grid-template-rows:minmax(0,1fr);
+}
+html.tsb-v3 #loginScreen.login-shell::before {content:none !important}
+html.tsb-v3 #loginScreen .login-hero-v46 {
+  background:
+    linear-gradient(90deg,rgba(4,20,22,.43),rgba(4,21,21,.16) 63%,rgba(5,19,19,.07)),
+    linear-gradient(0deg,rgba(4,18,20,.42),transparent 34%,transparent 75%,rgba(4,19,22,.27)),
+    #0c2121 url("/assets/competition/study-2cb1ded1dfcc.webp") 84% center / cover no-repeat !important;
+  min-height:0 !important;
+  height:100%;
+  overflow:hidden;
+  padding:0 !important;
+}
+#loginScreen .geomind-brand .logo img {display:block}
+#loginScreen #loginHeroHeadingV181.tsb35-login-heading {
+  position:absolute !important;
+  inset:22% auto auto 8% !important;
+  width:90%;
+  margin:0 !important;
+}
+#loginScreen #loginHeroHeadingV181 .ink-subtitle-main-v181 {
+  font-size:clamp(34px,4.45vw,76px) !important;
+  letter-spacing:.04em !important;
+  text-shadow:0 2px #633b2e,0 10px 28px #09221f !important;
+}
+#loginScreen #loginHeroHeadingV181 .ink-subtitle-main-v181::after {
+  text-shadow:none;
+  box-shadow:none;
+  letter-spacing:.24em;
+  font:600 10px/1.5 Georgia,serif;
+  padding:3px 9px;
+  transform:none;
+  bottom:-20px;
+}
+#loginScreen .quote-carousel {
+  left:7.5% !important;
+  bottom:7% !important;
+  width:min(67%,740px) !important;
+  max-width:none !important;
+  padding:20px 24px !important;
+  background:linear-gradient(110deg,rgba(5,23,24,.95),rgba(6,26,26,.83)) !important;
+  border-radius:4px 12px 12px 4px !important;
+}
+#loginScreen .quote-carousel blockquote {
+  font:500 clamp(16px,1.36vw,22px)/1.82 KaiTi,STKaiti,"Kaiti SC",var(--gm-title) !important;
+  max-width:none;
+  letter-spacing:.025em;
+  color:#f5efe0;
+}
+#loginScreen .quote-meta {font-family:var(--gm-title)}
+#loginScreen .quote-meta::before {content:"胡焕庸"; margin-right:.35em}
+#loginScreen .tsb-prop-thread {top:19%;right:7%;width:22%}
+#loginScreen .tsb-prop-tag {top:12%;right:14%}
+#loginScreen .tsb-prop-magnifier {
+  bottom:16%;right:9%;width:clamp(75px,7vw,112px);height:auto;aspect-ratio:1;
+  border:5px solid #cbab71;outline:1px solid #533e25;
+  box-shadow:inset 0 0 0 2px #70562d,inset 0 0 20px #e2efdd44,2px 8px 12px #130d09b3;
+  background:linear-gradient(140deg,#fff6dc44,transparent 40%,#2e4b4926);
+}
+#loginScreen .tsb-prop-magnifier::after {bottom:-21px;right:-58px;height:11px}
+#loginScreen .tsb-prop-coordinate {bottom:5%;right:8%;background:#102d29ee}
+html.tsb-v3 #loginScreen .login-side-v46 {
+  position:relative !important;
+  inset:auto !important;
+  box-sizing:border-box;
+  width:auto !important;
+  margin:0 !important;
+  padding:clamp(16px,2.4vw,40px) !important;
+  gap:0;
+  overflow:auto !important;
+  justify-content:flex-start !important;
+}
+html.tsb-v3 #loginScreen .login-card-v46 {
+  flex:none;
+  width:100%;
+  margin:auto 0 !important;
+  padding:clamp(20px,2vw,32px) !important;
+  border-radius:10px !important;
+  border:1px solid #dfd3b4 !important;
+  border-top:4px solid var(--gm-brass) !important;
+  box-shadow:0 18px 54px #03100f55 !important;
+  color:var(--gm-ink);
+}
+#loginScreen .login-card-v46:after, #loginScreen .teacher-entry:before {content:none !important}
+#loginScreen .login-card-v46 h2 {font:700 26px/1.45 var(--gm-title) !important}
+#loginScreen .login-card-v46 .hint {font-size:14px !important; color:#5c675b !important}
+#loginScreen .login-card-v46 input {height:44px !important; font-size:16px !important; border-radius:5px !important; padding:9px 12px !important}
+#loginScreen .login-card-v46 input:focus {outline:2px solid #417665;outline-offset:1px}
+#loginScreen .login-actions {display:grid !important;grid-template-columns:1fr 1fr;gap:8px !important}
+#loginScreen .login-actions button {font-size:15px !important;min-height:43px;padding-inline:4px !important;white-space:nowrap}
+#loginScreen .teacher-entry {
+  width:100%;justify-content:center; margin:18px 0 0 !important;
+  border:0 !important;background:none !important; color:#2b5345 !important;
+  font:600 15px/1.6 var(--gm-reading) !important;padding:6px 0 !important;
+}
+#loginScreen .teacher-entry::after {content:"→";padding-left:4px}
+#loginScreen .competition-entry {margin-top:20px;padding-top:17px;border-color:#d9d2bc}
+#loginScreen .competition-entry .actions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#loginScreen .competition-entry button {padding:9px 2px !important;border-radius:5px;white-space:nowrap;font-size:15px !important;background:#f3eddb}
+#loginScreen .competition-entry button[data-demo-role] {background:#e1ece2;border-color:#94af99}
+#loginScreen #loginError:not(:empty) {font-size:15px;margin-block:10px;line-height:1.55}
+#competitionInfo .course-intro-v46 {
+  position:static !important;
+  max-height:none !important;
+  overflow:visible !important;
+  padding:14px 16px !important;
+  margin:14px 0 !important;
+  background:#e9ecdf !important;
+  color:#254038 !important;
+  font:15px/1.7 var(--gm-reading) !important;
+}
+#competitionInfo .course-intro-v46 :is(span,p) {color:#254038 !important}
+#competitionInfo .course-intro-v46::before {display:none}
+dialog.competition-dialog {width:min(530px,92vw);max-height:85dvh;box-sizing:border-box;overflow:auto}
+dialog.competition-dialog [data-save] {color:white;background:#254c40}
+@media(min-width:781px) and (max-width:1050px) {
+  html.tsb-v3 #loginScreen.login-shell:not(.hidden) {grid-template-columns:minmax(0,1fr) 367px !important}
+  #loginScreen #loginHeroHeadingV181.tsb35-login-heading {left:4% !important}
+  #loginScreen #loginHeroHeadingV181 .ink-subtitle-main-v181 {font-size:3.85vw !important}
+  #loginScreen .quote-carousel {width:84% !important}
+  #loginScreen .tsb-prop-magnifier {display:none}
+}
+@media(max-height:740px) and (min-width:781px){
+  html.tsb-v3 #loginScreen .login-side-v46 {padding-block:12px !important}
+  html.tsb-v3 #loginScreen .login-card-v46 {padding:16px 24px !important}
+  #loginScreen .login-card-v46 .field {margin:6px 0 !important}
+  #loginScreen .competition-entry {margin-top:12px;padding-top:11px}
+  #loginScreen .teacher-entry {margin-top:10px !important}
+  #loginScreen .quote-carousel {bottom:4% !important;padding:13px 17px !important}
+}
+@media(max-width:780px) {
+  html.tsb-v3 #loginScreen.login-shell:not(.hidden) {display:block !important;height:auto;overflow:visible !important}
+  html.tsb-v3 #loginScreen .login-hero-v46 {height:254px !important}
+  #loginScreen #loginHeroHeadingV181.tsb35-login-heading {inset:94px auto auto 6% !important}
+  #loginScreen .quote-carousel, #loginScreen .tsb-login-kit {display:none !important}
+  #loginScreen .geomind-brand.v46-brand {inset:17px 18px auto !important;width:auto !important}
+  #loginScreen #loginHeroHeadingV181 .ink-subtitle-main-v181 {font-size:clamp(25px,7.7vw,42px) !important}
+  #loginScreen #loginHeroHeadingV181 .ink-subtitle-main-v181::after {left:55px;font-size:8px}
+  html.tsb-v3 #loginScreen .login-side-v46 {display:block !important;padding:0 14px 22px !important;overflow:visible !important;background:transparent !important}
+  html.tsb-v3 #loginScreen .login-card-v46 {max-width:460px;margin:0 auto !important;padding:20px !important}
+}
+
+/* The hub has its own role-aware header. Keep the lesson navigator out of it. */
+html body:has(#courseHub:not(.hidden)) #u32Nav {display:none !important}
+html.ui29-ready #case45CatalogHeader .case45-brand {font:700 clamp(16px,1.5vw,22px)/1.3 var(--gm-title);letter-spacing:.035em}
+html.ui29-ready #case45CatalogHeader .case45-head-actions {flex-shrink:0}
+#platform #ui29CatalogRail button {font:600 15px/1 var(--gm-reading);position:relative;border:1px solid #9aab9890;border-radius:5px;transition:.16s ease}
+#platform #ui29CatalogRail button[aria-current=true] {background:#ebd8a6;color:#18382e;border-color:#f8e8bb;box-shadow:0 0 0 3px #ead7a41a}
+#ui29CatalogRail button:is(:focus-visible,:hover)::before {
+  content:attr(data-course-title);
+  position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);
+  background:#102e2b;color:#fff4d1;padding:10px 14px;
+  border:1px solid #aa996d;border-radius:5px;
+  width:max-content;max-width:min(320px,60vw);
+  font:500 16px/1.5 var(--gm-reading);box-shadow:0 6px 22px #0005;pointer-events:none;
+}
+html.ui29-ready #courseHub #ui29CatalogScene .case45-course h2 {text-wrap:balance;line-height:1.35 !important;font-family:var(--gm-title) !important}
+html.ui29-ready #courseHub #ui29CatalogScene .case45-course-foot .case45-button:not(:disabled) {
+  color:#173b32 !important; background:#e8d39d !important; border:1px solid #f4e0ac !important;
+  font:700 17px/1.5 var(--gm-reading); padding:12px 22px; border-radius:5px;
+}
+html.ui29-ready #courseHub #ui29CatalogScene .case45-course-foot .case45-button:hover {filter:brightness(1.12)}
+@media(max-width:680px) {
+  html.ui29-ready #case45CatalogHeader {gap:8px;padding:10px !important}
+  html.ui29-ready #case45CatalogHeader .case45-brand {white-space:normal;letter-spacing:0;font-size:14px}
+  html.ui29-ready #case45CatalogHeader .case45-head-actions {gap:5px}
+  html.ui29-ready #case45CatalogHeader button {min-width:auto !important;font-size:13px !important;padding:6px !important}
+  html.ui29-ready #ui29CatalogScene #ui29CatalogRail button {height:31px;width:31px}
+  html.ui29-ready #courseHub #ui29CatalogScene .case45-course h2 {font-size:clamp(22px,6.2vw,34px) !important}
+}
+
+/* Keep the case title, guide, tools, and the last stage reachable together. */
+html body.tsb-allcases-mode #case43Bar {top:0 !important}
+html body.tsb-allcases-mode #case43Rail {top:50% !important;transform:translateY(-50%);gap:7px}
+html body.tsb-allcases-mode #case43Axis .case43-tab.active {background:#365444 !important;box-shadow:inset 0 3px #e5c786;color:#fff2cd}
+html body.tsb-allcases-mode #case43Axis .case43-tab.active em {background:#e1c88b;color:#1e3d35}
+html body.tsb-allcases-mode #case43Axis .case43-tab.active small {color:#f6ebcf}
+html body.tsb-allcases-mode #case43Axis .case43-tab:hover {background:#2a493e}
+html body.tsb-allcases-mode #platform .case43-home-sheet {border-radius:5px;gap:18px 28px;padding:clamp(17px,2vw,30px) !important}
+html body.tsb-allcases-mode #platform .case43-home-copy h1 {font:700 clamp(30px,3.1vw,52px)/1.28 var(--gm-title) !important;text-wrap:balance;letter-spacing:0 !important}
+html body.tsb-allcases-mode #platform .case43-home-copy p {font-size:clamp(16px,1.32vw,20px) !important;line-height:1.72 !important;margin:12px 0 !important}
+html body.tsb-allcases-mode #platform .case43-home-road button {min-height:60px;padding:11px 16px !important;border-radius:5px !important}
+html body.tsb-allcases-mode #platform .case43-home-road button:hover {filter:brightness(1.15)}
+html body.tsb-allcases-mode #platform .case43-home {min-height:0 !important;padding:14px !important}
+html body.tsb-allcases-mode #platform .case43-home-foot {padding-top:12px !important}
+html body.tsb-allcases-mode #platform .case43-home-foot p {font-size:14px !important}
+html body.tsb-allcases-mode #platform .case43-home-label {margin-block:5px !important}
+html body.tsb-allcases-mode #platform .case43-home-copy blockquote {padding:11px 16px !important;margin:12px 0 !important;font-size:18px !important}
+html body.tsb-allcases-mode #ag2AIOpen51 {bottom:94px !important;right:24px !important}
+html body.tsb-allcases-mode #geomindSaveStatusV22 {bottom:88px !important}
+html body #geomindSaveStatusV22[data-state=synced] {font-size:13px !important;padding:6px 12px !important;border-radius:6px !important;box-shadow:0 2px 6px #0002 !important}
+html body:has(#courseHub:not(.hidden)) #geomindSaveStatusV22[data-state=synced] {display:none}
+html body.tsb-allcases-mode #case43Bar .case43-user {color:#e6d8b4;font-size:15px}
+@media(max-height:820px) and (min-width:1001px) {
+  html body.tsb-allcases-mode #platform .case43-home-road button {padding:8px 14px !important;min-height:0}
+  html body.tsb-allcases-mode #platform .case43-home-copy h1 {font-size:clamp(28px,2.65vw,40px) !important}
+  html body.tsb-allcases-mode #platform .case43-home-sheet {gap:10px 24px;padding:18px 24px !important}
+}
+@media(max-width:680px) {
+  html body.tsb-allcases-mode #platform .case43-home {padding:0 !important}
+  html body.tsb-allcases-mode #platform .case43-home-sheet {grid-template-columns:minmax(0,1fr);padding:16px !important}
+  html body.tsb-allcases-mode #case43Rail {top: auto !important;transform:none}
+}
+
+/* Dispatch desk. Keep the legacy lesson drawers available inside teaching scenes only. */
+html.demo-session body #case45Password,
+html.demo-session #u32TeacherDesk :is([data-u32="teacher-password"],[data-u32="teacher-delete"]),
+html body.tsb-teacher-role:has(#page-teacher:not(.hidden),#page-sources:not(.hidden))
+  :is(#tsbCommandbar,#tsbBottomAxis,.tsb-drawer-rail,#tsb2Commandbar,.tsb2-bottom-axis,.tsb2-drawer-rail,#u32Nav,#u32Next) {display:none !important}
+html body.tsb-teacher-role:has(#page-teacher:not(.hidden),#page-sources:not(.hidden)) {padding-top:0 !important}
+html body.tsb-teacher-role #platform .topbar {
+  position:sticky;top:0 !important;z-index:95; gap:9px; min-height:68px !important;
+  padding:10px clamp(14px,2vw,32px) !important;box-sizing:border-box;
+}
+html body.tsb-teacher-role #platform .topbar #tsb35GlobalFullscreen {position:static !important;margin:0;flex-shrink:0}
+html body.tsb-teacher-role #platform .topbar :is(#presentationToggleV18,#tsb35GlobalFullscreen,.logout) {
+  flex-shrink:0 !important;width:auto !important;min-width:0 !important;min-height:40px !important;
+  padding:8px 13px !important;font:600 15px/1.35 var(--gm-reading) !important;white-space:nowrap;border-radius:5px !important;
+}
+html body.tsb-teacher-role #platform .topbar :is(#presentationToggleV18,#tsb35GlobalFullscreen,.logout):hover {filter:brightness(1.23)}
+html body.tsb-teacher-role #platform .topbar>.row {flex:1;min-width:0}
+html body.tsb-teacher-role #platform .topbar .user-chip {width:auto;gap:12px;flex-shrink:0}
+html body.tsb-teacher-role #platform .topbar #pageTitle {font:700 22px/1.45 var(--gm-title) !important;letter-spacing:.04em !important}
+html body.tsb-teacher-role:has(#page-teacher:not(.hidden)) #teacherQuickbarV11 {display:none !important}
+html body.tsb-teacher-role #platform>.sidebar {overflow-y:auto;scrollbar-width:thin}
+html body.tsb-teacher-role #platform>.sidebar .side-brand {gap:8px;padding:6px 4px 16px}
+html body.tsb-teacher-role #platform>.sidebar .side-brand>span {font:700 18px/1.4 var(--gm-title);letter-spacing:0;white-space:nowrap}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-identity {margin:6px 0 16px;padding:12px 9px}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav-caption {display:none}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav {padding:9px 12px;gap:10px;margin:4px 0;background:transparent;color:#e9ebd7}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav b {font:600 16px/1.4 var(--gm-reading)}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav small {margin-top:2px;font-size:12px;color:#b5c8bd}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav.active,
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav:hover {background:#2a483c;color:#f1dfae;border-color:#88764d}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav.active {border-left:3px solid #ead39b}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-duty {margin-top:18px;line-height:1.55}
+html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-duty p {display:none}
+html.ui29-ready body.tsb-teacher-role #platform>.main {background:#eeeadd !important;min-width:0}
+html.ui29-ready body.tsb-teacher-role #platform>.main .content {padding:clamp(14px,1.8vw,26px) !important}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher:not(.hidden) {
+  display:flex !important;flex-direction:column;
+  gap:16px;max-width:1560px;min-width:0;margin:auto;padding:0 0 54px !important;
+  background:transparent !important; border:0 !important;
+}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher > * {
+  margin-block:0 !important;min-width:0;max-width:100%;box-sizing:border-box;flex-shrink:0;
+}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero {
+  order:-10;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,42%);
+  align-items:center;gap:24px;padding:21px 26px !important;
+  background:linear-gradient(110deg,#143732,#254d40) !important;border-radius:7px !important;
+}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero :is(.badge,h2),
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero:after {display:none}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero p {
+  font:600 clamp(16px,1.32vw,21px)/1.65 var(--gm-title) !important;margin:0;max-width:none;color:#fcf0cd !important;
+}
+#page-teacher .teacher-v11-hero>div:first-child::before {
+  content:"当前调阅";display:block;font:600 13px/1.4 var(--gm-reading);letter-spacing:.14em;margin:0 0 7px;color:#d6bd85
+}
+html body.tsb-teacher-role #platform #page-teacher .teacher-v11-actions {display:grid;grid-template-columns:1fr 1fr;gap:9px;min-width:0;max-width:none;width:100%}
+html body.tsb-teacher-role #platform #page-teacher #teacherCourseFilter {
+  grid-column:1/-1;min-width:0;width:100%;max-width:none;padding:8px 12px;min-height:43px;font:600 16px/1.45 var(--gm-reading) !important;border-radius:5px
+}
+html body.tsb-teacher-role #platform #page-teacher .teacher-v11-actions button {
+  padding:8px 5px !important;min-height:39px;white-space:nowrap;
+  font:600 15px/1.4 var(--gm-reading) !important; color:#f3e7c7 !important;background:#32584a !important;border:1px solid #88a18d !important;
+}
+html body.tsb-teacher-role #platform #page-teacher .teacher-v11-actions .primary {background:#e7d39f !important;color:#193d34 !important;border-color:#efdcad !important}
+#page-teacher #refreshRoster[aria-busy=true]::after {content:"…"}
+#page-teacher #course-export77 {order:-9}
+#page-teacher .teacher-v11-stats {order:-7;gap:12px}
+#page-teacher .teacher-v11-grid {order:-6;gap:14px}
+#page-teacher .teacher-v11-grid>.card {margin:0 !important;min-width:0;overflow-wrap:anywhere}
+#page-teacher .competition-toolbar {order:-8}
+#page-teacher .u32-paper:has(#u32TeacherDesk) {order:2}
+#page-teacher #case45CourseControls {order:3}
+#page-teacher #case44ClassroomService {order:4}
+#page-teacher > button {align-self:flex-start}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher :is(.card,.stat,.u32-paper:has(#u32TeacherDesk)) {
+  color:#234737 !important;background:#fffdf6 !important;border:1px solid #d4ccb4 !important;
+  border-radius:7px !important;box-shadow:0 2px 5px #36412308 !important;
+}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-stats .stat {padding:13px 20px !important;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:0}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .stat strong {font-size:27px !important}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .muted {color:#506356 !important}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher .card h3 {color:#234737 !important;font:700 20px/1.45 var(--gm-title) !important;letter-spacing:.02em}
+html.ui29-ready body.tsb-teacher-role #platform #page-teacher :is(#case45CourseControls,#case44ClassroomService) h3 {color:#f5e4b8 !important}
+html body.tsb-teacher-role #page-teacher .teacher-answers-v11 {overflow-x:auto}
+@media(max-height:710px) {
+  html body.tsb-teacher-role #tsbTeacherNavV41 :is(.tsb41-identity,.tsb41-duty) {display:none}
+}
+@media(max-width:1100px) {
+  html body.tsb-teacher-role #platform .topbar .user-chip>:not(button) {display:none}
+  html body.tsb-teacher-role #platform .topbar {flex-wrap:wrap}
+  html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav {min-width:max-content}
+  html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero {grid-template-columns:minmax(0,1fr) minmax(305px,48%);gap:12px;padding:15px !important}
+}
+@media(max-width:1000px) {
+  html.ui29-ready body.tsb-teacher-role #platform:not(.hidden) {display:block !important;min-width:0 !important}
+  html.ui29-ready body.tsb-teacher-role #platform>.sidebar {
+    display:block !important; position:static !important;overflow-x:auto;height:auto !important;
+    width:100% !important;max-width:none !important;min-height:0 !important;
+    padding:6px 10px !important;box-sizing:border-box;
+  }
+  html.ui29-ready body.tsb-teacher-role #platform>.main {margin:0 !important;width:100% !important;min-width:0 !important}
+
+  html body.tsb-teacher-role #tsbTeacherNavV41 {display:flex;gap:6px;overflow:auto}
+  html body.tsb-teacher-role #tsbTeacherNavV41 :is(.tsb41-identity,.tsb41-duty,.tsb41-nav small) {display:none}
+  html body.tsb-teacher-role #tsbTeacherNavV41 .tsb41-nav {flex-shrink:0;width:auto;padding:8px 9px;margin:0;gap:5px}
+  html body.tsb-teacher-role #platform>.sidebar .side-brand {display:none}
+}
+@media(max-width:720px) {
+  html.ui29-ready body.tsb-teacher-role #platform #page-teacher .teacher-v11-hero {grid-template-columns:minmax(0,1fr)}
+  html.ui29-ready body.tsb-teacher-role #platform #page-teacher :is(.teacher-v11-stats,.teacher-v11-grid) {grid-template-columns:minmax(0,1fr)}
+  html body.tsb-teacher-role #platform .topbar>.row {display:none}
+  html body.tsb-teacher-role #platform .topbar {justify-content:space-between;padding:7px 10px !important;min-height:50px !important;gap:4px}
+  html body.tsb-teacher-role #platform .topbar :is(#presentationToggleV18,#tsb35GlobalFullscreen,.logout) {padding:7px !important;font-size:14px !important}
+  #page-teacher #case45CourseControls .case45-course-controls-grid {grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce) {
+  :is(#loginScreen,#courseHub,#page-teacher,#case43Bar,#case43Axis,#tsbTeacherNavV41,.competition-dialog) button {transition:none}
+}
+
+/* Keep the demo watermark in the header instead of covering an action. */
+@media screen {
+  html.demo-session body.tsb-teacher-role:has(#page-teacher:not(.hidden),#page-sources:not(.hidden))::after,
+  html.demo-session body:has(#courseHub:not(.hidden))::after {display:none}
+}
+@media screen and (max-width:1100px) {
+  html.demo-session body.tsb-teacher-role #platform .topbar::before {content:"演示数据";color:#f3deac;font-size:14px;white-space:nowrap}
+}
+/* The first two lessons already have a persistent return and logout strip.
+   Leave the original actions in place if that strip is unavailable. */
+@media screen {
+  html.u32-ready body.tsb-historical-mode:has(> #u32Nav:not([hidden])) #tsbCommandbar :is([data-tsb-action="hub"],[data-tsb-action="logout"]),
+  html.u32-ready body.tsb2-modern-mode:has(> #u32Nav:not([hidden])) #tsb2Commandbar :is([data-tsb2-action="hub"],[data-tsb2-action="logout"]) {
+    display:none !important
+  }
+  html.u32-ready body.tsb-historical-mode:has(> #u32Nav:not([hidden])) #tsbCommandbar {
+    padding-right:74px !important;
+  }
+  html.u32-ready body.tsb-historical-mode .tsb-drawer-rail {top:max(132px,20vh) !important}
+  html.u32-ready body:is(.tsb-historical-mode,.tsb2-modern-mode) #u32Nav button {
+    font:600 15px/1.35 var(--gm-reading);border-radius:5px;
+    background:#244940;color:#f5e9cc;border-color:#809781
+  }
+  html.u32-ready body:is(.tsb-historical-mode,.tsb2-modern-mode) #u32Nav button:hover {
+    background:#315c50
+  }
+}
+
+/* The short mobile header should never displace the sign-in form. */
+#loginScreen .quote-meta {flex-wrap:wrap;gap:4px;line-height:1.65}
+@media(max-width:780px) {
+  html.tsb-v3 #loginScreen .login-side-v46 {padding-bottom:14px !important}
+  html.tsb-v3 #loginScreen > .quote-carousel {
+    display:block !important;position:relative !important;inset:auto !important;
+    width:min(calc(100% - 28px),460px) !important;max-width:460px !important;
+    margin:0 auto 18px !important;padding:14px 18px !important;
+    box-sizing:border-box;box-shadow:none !important;
+  }
+  #loginScreen .quote-carousel blockquote {font-size:16px !important;line-height:1.75 !important}
+  #loginScreen .quote-meta {font-size:13px !important}
+}
+@media(min-width:781px) and (max-height:640px){
+  #loginScreen #loginHeroHeadingV181.tsb35-login-heading {top:16% !important}
+  #loginScreen .quote-carousel blockquote {font-size:16px !important;line-height:1.6 !important}
+  #loginScreen .quote-carousel {bottom:3% !important;padding:10px 16px !important}
+}
+@media(min-width:781px) and (max-height:560px){
+  html.tsb-v3 #loginScreen .login-hero-v46 {min-height:550px !important}
+  html.tsb-v3 #loginScreen.login-shell:not(.hidden) {overflow:auto !important}
+}

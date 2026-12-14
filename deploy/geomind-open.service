@@ -1,0 +1,33 @@
+[Unit]
+Description=GeoMind competition classroom
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=geomind-open
+Group=geomind-open
+WorkingDirectory=/opt/geomind-open/current
+Environment=GEOMIND_ENV_FILE=/var/lib/geomind-open/service.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/bash /opt/geomind-open/current/scripts/start.sh
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=45
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+ReadWritePaths=/var/lib/geomind-open/data
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

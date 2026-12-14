@@ -1,0 +1,47 @@
+[
+  {
+    "file": "sources/panama-2023-nasa.jpg",
+    "title": "2023年巴拿马运河太平洋入口：等待通航的船舶",
+    "date": "2023-08-18",
+    "source": "NASA Earth Observatory / Wanmei Liang；USGS Landsat 8",
+    "url": "https://science.nasa.gov/earth/earth-observatory/panama-canal-traffic-backup-151778/",
+    "license": "NASA / USGS公开影像；保留署名，不作官方背书",
+    "dimensions": "784×708",
+    "caption": "2023年8月18日Landsat 8影像。图中的船舶在运河太平洋一侧等候；需要结合供水与限航材料解释，不能仅凭影像判断每艘船的等待原因。"
+  },
+  {
+    "file": "sources/panama-esa-radar.jpg",
+    "title": "巴拿马运河、加通湖与两端船舶活动",
+    "date": "数据2020—2022；发布2023-10-20",
+    "source": "Contains modified Copernicus Sentinel data (2020–22), processed by ESA",
+    "url": "https://www.esa.int/ESA_Multimedia/Images/2023/10/Earth_from_Space_Panama_Canal",
+    "download_url": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2023/10/earth_from_space_panama_canal/25142383-1-eng-GB/Earth_from_Space_Panama_Canal.jpg?dl",
+    "license": "CC BY-SA 3.0 IGO",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+    "dimensions": "1623×1623",
+    "caption": "雷达合成图：2020年蓝色、2021年绿色、2022年红色。彩色点状痕迹反映船舶活动，中央黑色曲折水体为加通湖；此图用于识别运河空间结构，不是2023年干旱影像。"
+  },
+  {
+    "file": "sources/red-sea-eia-2024.svg",
+    "title": "红海通道与绕行好望角：实际商业航路对照",
+    "date": "2024-06-11",
+    "source": "U.S. Energy Information Administration (EIA)",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=62263",
+    "download_url": "https://www.eia.gov/todayinenergy/images/2024.06.11/chart2.svg",
+    "license": "美国联邦机构公开材料；保留EIA署名及原图标识",
+    "dimensions": "SVG 600.85×285.12，含原始栅格底图",
+    "caption": "对照苏伊士运河、曼德海峡和好望角的位置，追踪通往鹿特丹的两类路径。图为2024年6月商业航路示意，不表示本课上海—鹿特丹任务的精确航线或里程。"
+  },
+  {
+    "file": "sources/black-sea-un-2022.png",
+    "pdf": "sources/black-sea-un-2022.pdf",
+    "title": "黑海粮食倡议：三港口—人道航运走廊—伊斯坦布尔",
+    "date": "2022-08-25有效",
+    "source": "United Nations / OCHA / Joint Coordination Centre",
+    "url": "https://turkiye.un.org/en/196666-jcc-announces-new-shipping-route",
+    "download_url": "https://turkiye.un.org/sites/default/files/2022-08/MHC%20chart_.pdf",
+    "license": "联合国公开资料引用；保留原图日期、署名与地图免责声明，未改绘地理内容",
+    "dimensions": "1489×2105；保留原始矢量PDF",
+    "caption": "这是2022年8月粮食倡议时期的通道图，显示敖德萨等三港口、黑海航运走廊与土耳其检查区。用于解释“港口—通道—协调机制”的联系，不作为现行航行指引。"
+  }
+]

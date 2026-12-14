@@ -1,0 +1,101 @@
+/* Reading surfaces are flat; cinematic depth belongs to the scene and its objects. */
+html.cine30-ready .cine30-home-host{padding:clamp(20px,3vw,44px) max(64px,5vw) 32px!important;background:#0c191a!important;display:block!important;min-height:100%;color:#f3eddc}
+html.cine30-ready #page-t1l2-home>.tsb2-page{padding:0!important;background:#0c191a!important}
+html.cine30-ready .cine30-hero{max-width:1480px;margin:0 auto;color:#eee8d6;background:transparent!important;border:0!important;box-shadow:none!important}
+.cine30-hero *{box-sizing:border-box}
+.cine30-mast{display:flex;justify-content:space-between;gap:20px;padding:0 0 19px;border-bottom:1px solid #b8a47940;color:#c8b890;font:600 12px/1.5 system-ui,"Microsoft YaHei",sans-serif;letter-spacing:.1em}
+.cine30-mast i{font-style:normal;letter-spacing:.16em;color:#c1cbc3;margin-left:22px;font-weight:400}
+.cine30-scene-grid{display:grid;grid-template-columns:minmax(310px,.85fr) minmax(380px,1.25fr);align-items:center;gap:24px;min-height:390px}
+.cine30-intro{position:relative;z-index:2;padding:36px 0 25px;max-width:500px}
+.cine30-eyebrow{display:block;color:#d1bb84;font-size:12px;letter-spacing:.2em;margin-bottom:22px}
+html.cine30-ready .cine30-intro h1{font-family:"STSong","SimSun","Songti SC",serif!important;font-size:clamp(40px,4.8vw,68px)!important;font-weight:600!important;line-height:1.26!important;letter-spacing:.02em!important;margin:0 0 22px!important;color:#f6efd9!important;text-shadow:none!important}
+html.cine30-ready .cine30-intro>p{font:400 16px/1.9 system-ui,"Microsoft YaHei",sans-serif!important;color:#c8d0c7!important;margin:0!important;max-width:31em;text-wrap:pretty}
+.cine30-chapter-note{display:flex;gap:10px;align-items:center;color:#b8bda9;font-size:11px;letter-spacing:.04em;margin-top:27px;white-space:nowrap}
+.cine30-chapter-note i{width:19px;height:1px;background:#8b9778}
+.cine30-object-area{position:relative;min-width:0;background:radial-gradient(ellipse at 56% 52%,#65775928,transparent 66%)}
+.cine30-object-viewport{height:400px;position:relative;width:100%;isolation:isolate}
+.cine30-model-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;opacity:1}
+.cine30-model-ready .cine30-model-poster{opacity:0}
+.cine30-object-viewport canvas{position:absolute;inset:0;display:block;cursor:grab}
+.cine30-object-viewport canvas:active{cursor:grabbing}
+.cine30-object-tools{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin:0 6px 15px;color:#aebcaa;font-size:11px}
+html.cine30-ready .cine30-object-tools button{border:1px solid #ad9b7155;background:transparent;color:#d7c7a1;border-radius:3px;font-size:11px;padding:5px 10px;min-height:30px}
+.cine30-clue-bar{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #af9b7155;border-bottom:1px solid #af9b7155}
+html.cine30-ready .cine30-clue-bar button{display:flex;align-items:center;gap:18px;background:transparent;border:0;border-right:1px solid #af9b7133;border-radius:0;box-shadow:none;color:#cfdbce;padding:20px 24px;text-align:left;min-height:68px;transition:background 140ms,color 140ms,transform 100ms}
+html.cine30-ready .cine30-clue-bar button:last-child{border-right:0}
+.cine30-clue-bar button>span{font:400 19px Georgia,serif;color:#c5ad79}
+.cine30-clue-bar button>b{font-size:16px;font-weight:500;letter-spacing:.05em}
+.cine30-clue-bar button>i{margin-left:auto;font-style:normal;font-size:20px;opacity:.5}
+html.cine30-ready .cine30-clue-bar button[aria-pressed="true"]{background:#283c33;color:#fff2d0;box-shadow:inset 0 -2px #d2b47a}
+.cine30-clue-reader{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:22px 24px;background:#172821;border:1px solid #b5a17933;border-top:0;min-height:105px}
+.cine30-clue-label{font-size:11px;letter-spacing:.15em;color:#cfb880}
+html.cine30-ready .cine30-clue-copy{font:400 14px/1.8 system-ui,"Microsoft YaHei",sans-serif!important;max-width:48em;color:#e1e4d7!important;margin:6px 0 0!important}
+html.cine30-ready .cine30-primary{flex-shrink:0;background:#d2bc89;color:#192b25;border:1px solid #d2bc89;border-radius:4px;padding:13px 23px;font-size:14px;font-weight:600;min-height:46px;box-shadow:none;white-space:nowrap;transition:background 140ms,transform 100ms}
+.cine30-hero button:active,.cine30-voices button:active{transform:scale(.98)}
+.cine30-hero button:focus-visible,.cine30-voices button:focus-visible{outline:2px solid #f7d994;outline-offset:4px}
+.cine30-original-brief{max-width:1480px;margin:16px auto 0;color:#bbcab7}
+.cine30-original-brief>summary{cursor:pointer;padding:8px 0;font-size:12px;letter-spacing:.06em;list-style:revert}
+.cine30-original-brief[open]>summary{margin-bottom:20px}
+html.cine30-ready .cine30-original-brief .tsb-sheet{width:100%;margin:0;background:#f3efdf!important}
+.cine30-wayfinding{display:flex;gap:14px;align-items:center;max-width:1480px;margin:0 auto 18px;border-bottom:1px solid #bcaa7e40;padding:0 0 13px;color:#d8c396}
+.cine30-wayfinding>span{font-size:12px;letter-spacing:.14em;flex-shrink:0}
+html.cine30-ready .cine30-wayfinding p{font-size:13px;line-height:1.6;margin:0!important;color:#bac9bf!important}
+html.cine30-ready .cine30-wayfinding button{margin-left:auto;flex-shrink:0;background:transparent;border:1px solid #ad9b7155;color:#d7c7a1;border-radius:3px;padding:6px 12px;font-size:12px}
+html.cine30-ready .tsb-page,html.cine30-ready .tsb2-page{font-family:system-ui,"Microsoft YaHei",sans-serif;font-size:16px;line-height:1.75}
+html.cine30-ready .tsb2-page>.tsb2-page-inner{max-width:1440px}
+html.cine30-ready .tsb-hearing-header,html.cine30-ready .tsb2-section-head{background:transparent!important;box-shadow:none!important;border:0!important;padding:8px 0 22px!important}
+html.cine30-ready .tsb-hearing-header h2,html.cine30-ready .tsb2-section-head h1{font:600 clamp(25px,2.5vw,38px)/1.4 "STSong","SimSun",serif!important;color:#f2e8cb!important}
+html.cine30-ready .tsb-hearing-header p,html.cine30-ready .tsb2-section-head p{font-size:15px!important;color:#cbd4c7!important;line-height:1.8!important}
+html.cine30-ready .tsb2-panel.paper,html.cine30-ready .tsb-panel.paper,html.cine30-ready .tsb-evidence-form{background:#f5f1e6!important;color:#2c3e33!important;box-shadow:0 5px 20px #0001!important;border:1px solid #d3ccb7!important}
+html.cine30-ready .tsb-evidence-form :is(label,h3,p,.tsb-kicker){color:#354a3c!important}
+html.cine30-ready :is(.tsb-page,.tsb2-page) textarea{background:#fffef9!important;border:1px solid #b9bdab!important;color:#273b31!important;border-radius:5px!important;font:400 15px/1.75 system-ui,"Microsoft YaHei",sans-serif!important;padding:12px!important;box-shadow:none!important}
+html.cine30-ready :is(.tsb-page,.tsb2-page) textarea::placeholder{color:#778174!important;opacity:1}
+html.cine30-ready :is(.tsb-page,.tsb2-page) textarea:focus{outline:2px solid #6f927b!important;outline-offset:2px}
+.cine30-voices{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 0 20px;border-bottom:1px solid #bbb298;margin-bottom:22px}
+.cine30-voices>span{font-size:13px;color:#556753;margin-right:6px}
+html.cine30-ready .cine30-voices button{border:1px solid #aeb69f;border-radius:4px;background:#f6f2e5;color:#314c3d;padding:8px 15px;font-size:13px;min-height:38px}
+html.cine30-ready .cine30-voices button[aria-pressed="true"]{background:#254b3d;color:#f8f0d4}
+html.cine30-ready .cine30-voices .cine30-voice-decision{margin-left:auto;background:#254b3d;color:#f8f0d4}
+html.cine30-ready .tsb35-prologue-sheet{max-width:1280px!important;background:#f3efdf!important;padding:clamp(22px,3vw,40px)!important}
+html.cine30-ready .tsb35-case-head h1{font:600 clamp(27px,3vw,42px)/1.4 "SimSun",serif!important;color:#273f33!important}
+html.cine30-ready .tsb35-dialogue{background:#f6f2e7!important;color:#2f4736!important;border:1px solid #bcb69e!important;padding:24px!important}
+html.cine30-ready .tsb35-dialogue-text{color:#293e32!important;font:400 18px/1.9 system-ui,"Microsoft YaHei",sans-serif!important;min-height:95px}
+html.cine30-ready .tsb35-dialogue-name{color:#725e34!important;font-size:14px!important}
+html.cine30-ready .tsb35-scene-stage{height:230px!important;min-height:0!important;background:linear-gradient(90deg,#09212388,#0e1b1a33),url('/assets/e6849f41f831d6f8dedc.webp') center 45%/cover!important}
+.cine30-evidence-lead{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:16px 0 2px;color:#cbd3c2;font-size:14px}
+.cine30-worktabs{display:flex;gap:6px;border-bottom:1px solid #ad9b7155;padding-bottom:9px;scroll-margin-top:10px}
+html.cine30-ready .cine30-worktabs button{display:flex;gap:12px;align-items:center;background:transparent;color:#c6d0bf;border:1px solid transparent;border-radius:5px;padding:12px 22px;font-size:15px;font-weight:500;min-height:46px}
+.cine30-worktabs button>span{font:400 15px Georgia,serif;color:#c1ab7c}
+html.cine30-ready .cine30-worktabs button[aria-selected="true"]{background:#2a4437;border-color:#b5a07275;color:#fff3d3}
+.cine30-work-forward{display:flex;justify-content:space-between;align-items:center;gap:15px;margin:16px 0;color:#c8d3c4;font-size:13px}
+html.cine30-ready .cine30-work-forward button{padding:11px 18px;background:#d5c391;border:1px solid #d5c391;color:#173b2b;border-radius:4px;font-size:14px;white-space:nowrap}
+html.cine30-ready .cine30-hearing-grid{display:block!important}
+.cine30-hearing-grid>section,.cine30-hearing-grid>.tsb-panel{margin-top:20px!important}
+.cine30-hearing[data-cine-workspace="map"]>:is(#tsbEvidenceLimit26,.cine30-hearing-grid,.cine30-hearing-close),
+.cine30-hearing[data-cine-workspace="decision"]>:is(.tsb-evidence-workspace,.cine30-work-forward,.cine30-hearing-close),
+.cine30-hearing[data-cine-workspace="review"]>:is(.tsb-evidence-workspace,#tsbEvidenceLimit26,.cine30-work-forward),
+.cine30-hearing[data-cine-workspace="decision"]>.cine30-hearing-grid>:not(.tsb-direction-board),
+.cine30-hearing[data-cine-workspace="review"]>.cine30-hearing-grid>.tsb-direction-board{display:none!important}
+.cine30-investigation-note{font-size:13px;color:#bfceb9;padding:4px 0 13px}
+.cine30-investigation-note>summary{cursor:pointer;list-style:revert}
+.cine30-investigation-note[open] .tsb-callout{margin-top:12px!important}
+html.cine30-ready .cine30-hearing .tsb-hearing-header{padding-bottom:12px!important}
+html.cine30-ready .cine30-hearing .case44-flow{display:none!important}
+html.cine30-ready .cine30-hearing .tsb-direction-board{max-width:1100px;margin-left:auto;margin-right:auto;background:#f3efdf!important;color:#2a4235!important}
+html.cine30-ready .cine30-hearing .tsb-direction-board :is(h2,h3,label,p,.tsb-kicker){color:#314a3b!important}
+html.cine30-ready .cine30-hearing #tsb42AI{max-width:1100px;margin-left:auto;margin-right:auto}
+html.cine30-ready .cine30-hearing #tsbEvidenceLimit26{max-width:1100px;margin:20px auto!important}
+html.cine30-ready .cine30-evidence-lead button{background:transparent;color:#e4cf9b;border:1px solid #a99668;border-radius:4px;padding:9px 15px}
+html.cine30-ready .tsb2-material{border-radius:5px!important;box-shadow:none!important;border:1px solid #bbaf9260!important}
+html.cine30-ready .tsb2-material h3{font-size:18px!important;line-height:1.5!important}
+html.cine30-ready .tsb2-group-tabs{gap:8px!important;flex-wrap:wrap}
+html.cine30-ready .tsb2-group-tab{border-radius:4px!important;padding:12px 18px!important}
+html.cine30-reading :is(.tsb-page,.tsb2-page){background:#172722!important}
+html.cine30-reading :is(.tsb-commandbar,.tsb2-commandbar){background:#10251f!important;backdrop-filter:none!important}
+@media(hover:hover){html.cine30-ready .cine30-clue-bar button:hover{background:#2b4035}.cine30-primary:hover{filter:brightness(1.07)}}
+@media(min-width:1700px){.cine30-scene-grid{min-height:480px}.cine30-object-viewport{height:490px}.cine30-clue-reader{padding:27px 30px}.cine30-intro>p{font-size:18px!important}}
+@media(max-height:790px) and (min-width:1000px){.cine30-scene-grid{min-height:325px}.cine30-object-viewport{height:320px}.cine30-intro{padding:22px 0}.cine30-eyebrow{margin-bottom:15px}.cine30-clue-bar button{padding:15px 20px;min-height:59px}.cine30-clue-reader{padding:17px 20px;min-height:96px}html.cine30-ready .cine30-intro h1{font-size:48px!important;margin-bottom:17px!important}.cine30-chapter-note{margin-top:18px}}
+@media(max-width:1000px){html.cine30-ready .cine30-home-host{padding:24px 52px 24px 24px!important}.cine30-scene-grid{grid-template-columns:1fr 1fr;gap:12px}.cine30-object-viewport{height:330px}.cine30-clue-bar button{padding:14px;gap:10px}.cine30-clue-reader{align-items:flex-start}.cine30-clue-copy{font-size:13px!important}}
+@media(max-width:720px){.cine30-mast{font-size:10px}.cine30-mast i{display:none}.cine30-scene-grid{grid-template-columns:1fr}.cine30-intro{max-width:none;padding:24px 0 0}.cine30-eyebrow{margin-bottom:12px}.cine30-object-viewport{height:270px}.cine30-clue-bar button{gap:8px;padding:13px 8px;flex-wrap:wrap}.cine30-clue-bar button>b{font-size:13px}.cine30-clue-bar button>i{display:none}.cine30-clue-reader{display:block;padding:18px}.cine30-primary{margin-top:17px}.cine30-chapter-note{margin-top:18px}.cine30-wayfinding>p{display:none}.cine30-voices .cine30-voice-decision{margin-left:0}.cine30-voices>span{width:100%}.cine30-mast>span:last-child{letter-spacing:0}}
+@media(prefers-reduced-motion:reduce){.cine30-hero *{transition:none!important;animation:none!important}.cine30-hero button:active{transform:none}}
+@media print{.cine30-hero,.cine30-wayfinding,.cine30-voices,.cine30-evidence-lead{display:none!important}}

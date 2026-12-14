@@ -1,2 +1,14 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Preserve audited asset bytes across Windows and Linux checkouts.
+* -text
+*.sh text eol=lf
+*.service text eol=lf
+*.conf text eol=lf
+*.pdf binary
+*.pptx binary
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+# Keep the exact third-party notice, including its original final blank line.
+frontend/assets/lesson5-r63/THREE-LICENSE.txt whitespace=-blank-at-eof

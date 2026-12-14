@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教学资料馆 · 地理时空调查局</title>
+<link rel="stylesheet" href="room.css?v=1.0">
+<script type="module" src="room.js?v=1.0-public"></script>
+</head>
+<body>
+<section id="shelf">
+  <nav aria-label="课时" id="courses"></nav>
+  <main>
+    <div class="top"><div><small id="mark">GEOMIND　 /　 ARCHIVE</small><h1 id="name">调阅教学资料</h1></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="查找图名、地名或文献" aria-label="查找图名、地名或文献"></label></div>
+    <div class="row"><div id="types"></div><span id="count" role="status">载入中…</span></div>
+    <div id="cards"></div>
+    <p id="hint" role="status"></p>
+  </main>
+</section>
+<section id="viewer" hidden>
+  <div id="tools">
+    <button id="back">← 返回资料</button><h2 id="fileTitle"></h2>
+    <a hidden id="researchSource" target="_blank" rel="noopener noreferrer">研究出处 ↗</a><a id="original" target="_blank" rel="noopener">新窗口打开 ↗</a><a id="download" download>下载</a>
+  </div>
+  <div class="paperTools" id="paperTools">
+    <div id="paging"><button id="prev">上一页</button><input id="page" aria-label="跳转页码" type="number" min="1" value="1"><span id="pages"></span><button id="next">下一页</button></div>
+    <div id="scale"><button aria-label="缩小" id="less">−</button><button id="fit" title="恢复适应窗口">适应窗口</button><button aria-label="放大" id="more">＋</button></div>
+  </div>
+  <div id="space"><div id="stage" tabindex="0"></div></div>
+  <div id="state" role="status" hidden></div>
+</section>
+<template id="tile"><button class="card"><span class="plate"><img loading="lazy" decoding="async" alt=""><b></b></span><span class="label"></span><span class="meta"></span></button></template>
+</body></html>

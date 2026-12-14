@@ -1,0 +1,19 @@
+/* Cine30 — calm archive surfaces; no external fonts or assets. */
+html.ui29-ready {
+  --ui-bg-deep:#0b1718; --ui-bg-elevated:#142a29; --ui-bg-toolbar:#112523;
+  --ui-paper:#f3efdf; --ui-paper-raised:#fcfaf2; --ui-ink:#303b34; --ui-brass:#b9a275;
+  --ui-text-primary:#f7f3e6; --ui-text-secondary:#c6cdc6; --ui-text-on-paper:#293b32; --ui-text-paper-muted:#5d685e;
+  --ui-border-subtle:rgba(153,144,115,.29); --ui-border-strong:#b9a275;
+  --radius-control:5px; --radius-card:7px; --radius-panel:9px; --radius-sheet:10px;
+  --shadow-card:0 2px 8px rgba(4,17,15,.06); --shadow-sheet:0 8px 28px rgba(2,11,10,.12); --shadow-floating:0 16px 48px rgba(0,9,10,.32);
+  --motion-press:100ms; --motion-fast:140ms; --motion-ui:180ms; --motion-panel:220ms;
+  --ease-out-ui:cubic-bezier(.2,.8,.2,1); --ease-move:cubic-bezier(.2,.75,.25,1); --ease-drawer:cubic-bezier(.22,.75,.25,1);
+  --type-display:clamp(2.35rem,4vw,4.25rem); --type-page:clamp(1.8rem,2.7vw,2.9rem); --type-section:clamp(1.2rem,1.6vw,1.6rem);
+  --type-card:1.1rem; --type-body:1rem; --type-secondary:.9375rem; --type-caption:.8125rem; --type-meta:.75rem;
+  color-scheme:light; font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif;
+}
+html.ui29-ready body {font-family:inherit}
+html.ui29-ready.ui29-motion-reduced {--motion-press:0ms;--motion-fast:0ms;--motion-ui:100ms;--motion-panel:100ms}
+@media(prefers-reduced-motion:reduce){html.ui29-ready{--motion-press:0ms;--motion-fast:0ms;--motion-ui:100ms;--motion-panel:100ms}}
+@media(prefers-reduced-transparency:reduce){html.ui29-ready{--ui-bg-toolbar:#112523;--ui-border-subtle:#9b957e}}
+@media(prefers-contrast:more){html.ui29-ready{--ui-text-secondary:#f1f0e5;--ui-text-paper-muted:#36493b;--ui-border-subtle:#89836f;--ui-border-strong:#c3aa75}}

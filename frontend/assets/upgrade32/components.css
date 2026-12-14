@@ -1,0 +1,41 @@
+/* Cine30 components: input fidelity, calm reading, immediate high-frequency feedback. */
+html.ui29-ready :is(h1,h2,h3,h4,p,small,label,button,input,textarea,select) {text-rendering:optimizeLegibility}
+html.ui29-ready :is(.tsb-sheet,.tsb-panel,.tsb2-page,.case43-page,#page-teacher) h1 {font-size:var(--type-page);line-height:1.25;letter-spacing:.015em}
+html.ui29-ready :is(.tsb-sheet,.tsb-panel,.tsb2-page,.case43-page,#page-teacher) h2 {font-size:var(--type-section);line-height:1.4;letter-spacing:.015em}
+html.ui29-ready :is(.tsb-sheet,.tsb-panel,.tsb2-page,.case43-page,#page-teacher) :is(p,li,label,textarea,input,select) {font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+html.ui29-ready :is(.tsb-sheet,.tsb-panel,.tsb2-page,.case43-page) :is(p,li) {line-height:1.75}
+html.ui29-ready :is(.tsb-btn,.tsb2-btn,.tsb2-icon-btn,.tsb2-drawer-tab,.case43-button,.case45-button,.btn,.primary-btn,.secondary-btn,.course-enter,.ag2-btn,.tsb41-nav,#case45FloatingAI button,#page-teacher button) {border-radius:var(--radius-control)!important;transition:transform var(--motion-press) var(--ease-out-ui),background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,opacity var(--motion-fast) ease;transform-origin:center;touch-action:manipulation;box-shadow:none!important;line-height:1.5}
+html.ui29-ready :is(.tsb-btn,.tsb2-btn,.tsb2-icon-btn,.case43-button,.case45-button,.btn,.primary-btn,.secondary-btn,.course-enter,.ag2-btn,#case45FloatingAI button,#page-teacher button):active:not(:disabled) {transform:scale(.98)}
+@media(hover:hover) and (pointer:fine){html.ui29-ready :is(.tsb-btn,.tsb2-btn,.case43-button,.case45-button,.btn,.primary-btn,.secondary-btn,.course-enter,.ag2-btn,#case45FloatingAI button,#page-teacher button):hover:not(:disabled){border-color:var(--ui-border-strong)!important;filter:brightness(1.045)}html.ui29-ready .tsb41-nav:hover{background:rgba(173,156,105,.13)!important}}
+html.ui29-ready :is(button,a,input,textarea,select,[tabindex]):focus-visible {outline:2px solid #bc9957!important;outline-offset:3px!important;box-shadow:0 0 0 4px rgba(201,170,99,.16)!important}
+html.ui29-ready :is(button,input,textarea,select):disabled {cursor:not-allowed!important;opacity:.58!important}
+html.ui29-ready button[aria-busy="true"] {cursor:wait!important;opacity:.75!important}
+html.ui29-ready :is(.tsb-page,.tsb2-page,.case43-page,#page-teacher,.modal-mask,.login-card-v46) :is(textarea,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),select) {background:#fffef8!important;color:#293f32!important;border:1px solid #acae99!important;border-radius:var(--radius-control)!important;box-shadow:none!important;transition:border-color var(--motion-fast) ease;font-size:max(15px,1em)}
+html.ui29-ready :is(textarea,input)::placeholder {color:#6e7b6f!important;opacity:1}
+html.ui29-ready :is(textarea,input,select):focus {border-color:#456b51!important}
+html.ui29-ready :is(.tsb-drawer,.tsb2-drawer) {transition:transform var(--motion-panel) var(--ease-drawer),opacity var(--motion-fast) ease!important;box-shadow:var(--shadow-floating)!important;border-color:var(--ui-border-strong)!important;transform-origin:right center}
+html.ui29-ready .tsb-drawer:not(.open) {transform:translateX(calc(100% + 1rem))!important;opacity:0;pointer-events:none}
+html.ui29-ready .tsb2-drawer:not(.open) {transform:translateX(calc(105% + 4rem))!important;opacity:0;pointer-events:none}
+html.ui29-ready :is(.tsb-drawer,.tsb2-drawer).open {transform:translateX(0)!important;opacity:1;pointer-events:auto}
+html.ui29-ready #case45FloatingAI {border:1px solid var(--ui-border-strong)!important;border-radius:var(--radius-panel)!important;box-shadow:var(--shadow-floating)!important}
+html.ui29-ready :is(.modal-mask,.ag2-modal,.def-pdf-modal,.huaihe2-pdf-modal,.h2v81-modal):not(.hidden) {background-color:rgba(4,16,17,.76)!important;backdrop-filter:none!important}
+html.ui29-ready :is(.modal-card,.student-answer-modal-v49,.ag2-modal-card,.def-pdf-shell,.huaihe2-pdf-shell,.h2v81-modal-panel) {border:1px solid var(--ui-border-strong)!important;border-radius:var(--radius-sheet)!important;box-shadow:var(--shadow-floating)!important}
+html.ui29-ready :is(.modal-card,.student-answer-modal-v49) {background:var(--ui-paper-raised)!important;color:var(--ui-text-on-paper)}
+html.ui29-ready #registerModal .modal-card {background:#17362f!important;color:#f4f1e4!important}
+html.ui29-ready #case45FloatingAI .bubble {border-radius:var(--radius-card)!important;box-shadow:none!important;line-height:1.75!important;font-size:15px!important}
+html.ui29-ready #case45FloatingAI .ai-compose {background:#e9ede3!important}
+html.ui29-ready #case45FloatingAI .ai-compose-box {border-radius:var(--radius-card)!important;border-color:#aebda5!important;box-shadow:none!important}
+html.ui29-ready :is(.hub-scroll-tip,.progress-dot) {animation:none!important}
+html.ui29-ready.ui29-motion-reduced :is(.tsb-drawer,.tsb2-drawer) {transition:none!important}
+html.ui29-ready.ui29-motion-reduced :is(.ink-title-v181,.ink-char-v181,.ink-wash-v181,.ink-specks-v181) {transform:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){html.ui29-ready :is(.tsb-drawer,.tsb2-drawer,#case45FloatingAI,.modal-mask,.ag2-modal,.def-pdf-modal,.huaihe2-pdf-modal,.h2v81-modal){transition:none!important}html.ui29-ready :is(.ink-title-v181,.ink-char-v181,.ink-wash-v181,.ink-specks-v181){transform:none!important;transition:none!important}}
+@media(prefers-contrast:more){html.ui29-ready :is(button,input,textarea,select,.tsb-drawer,.tsb2-drawer,.modal-card){border-width:2px!important}}
+/* Quiet edge tabs: keep every drawer action visible without competing with the case. */
+html.ui29-ready :is(.tsb-drawer-rail,.tsb2-drawer-rail) {right:9px;gap:7px}
+html.ui29-ready :is(.tsb-drawer-tab,.tsb2-drawer-tab) {width:36px!important;min-height:74px!important;padding:10px 7px!important;border:1px solid rgba(166,155,118,.35)!important;border-left:2px solid #93845e!important;border-radius:4px!important;background:#142c27!important;color:#d2ddce!important;box-shadow:none!important;font:500 13px/1.5 system-ui,"Microsoft YaHei","PingFang SC",sans-serif!important;writing-mode:vertical-rl;letter-spacing:.06em!important;cursor:pointer;touch-action:manipulation;transition:background-color 140ms ease,border-color 140ms ease,color 140ms ease!important}
+html.ui29-ready :is(.tsb-drawer-tab,.tsb2-drawer-tab)[aria-expanded="true"] {background:#27483b!important;border-left-color:#d1bc87!important;color:#fff8df!important}
+html.ui29-ready :is(.tsb-drawer-tab,.tsb2-drawer-tab):active {background:#2d4d3f!important;color:#fff9e7!important}
+@media(hover:hover) and (pointer:fine){html.ui29-ready :is(.tsb-drawer-tab,.tsb2-drawer-tab):hover{background:#234437!important;color:#faf3dc!important;border-color:#a99a70!important;filter:none!important}}
+@media(max-width:680px){html.ui29-ready :is(.tsb-drawer-rail,.tsb2-drawer-rail){right:4px;gap:6px}html.ui29-ready :is(.tsb-drawer-tab,.tsb2-drawer-tab){width:35px!important;min-height:68px!important;padding:8px 7px!important}}
+/* A paper evidence form must override the legacy dark-panel heading rule. */
+html.cine30-ready body.tsb-historical-mode #platform>.main .tsb-evidence-form :is(label,h2,h3,p,.tsb-kicker) {color:#354a3c!important}

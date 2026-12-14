@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>课程开发示例 · 地理时空调查局</title>
+<style>
+body{max-width:780px;margin:auto;background:#f5f0df;color:#1d4235;font:18px/1.65 "Microsoft YaHei",sans-serif;padding:24px}a{color:#22583f}section{margin:20px 0;padding:20px;background:#fffaf0;border:1px solid #b6a57b;border-radius:8px}textarea{display:block;width:98%;min-height:90px;font:inherit}button{font:inherit;background:#235541;color:white;border:0;border-radius:5px;padding:5px 14px;margin-top:10px}label{display:block}button:disabled{opacity:.55}pre{white-space:pre-wrap}h1{line-height:1.35}
+</style><script src="/course-registry.js"></script></head><body>
+<a href="/">← 返回调查局</a><h1></h1><p id="desc"></p><p id="scope"></p><div id="work"></div><p id="message" role="status"></p>
+<script>
+(async () => {
+  const code = decodeURIComponent(location.pathname.split('/').pop());
+  const course = window.GeoMindCourseRegistry.find(c => c.code === code && c.extension);
+  const host = document.getElementById('work'), status = document.getElementById('message');
+  const path = '/api/extensions/' + encodeURIComponent(code);
+  async function api(url, options) {
+    const response = await fetch(url, options), data = await response.json();
+    if (!response.ok) throw Error(data.error || '请求失败');
+    return data;
+  }
+  const node = (type, text) => Object.assign(document.createElement(type), {textContent:text});
+  try {
+    if (!course) throw Error('课时未注册');
+    const auth = await api('/api/auth/session');
+    document.querySelector('h1').textContent = course.title;
+    document.getElementById('desc').textContent = course.desc;
+    if (auth.demo) document.getElementById('scope').textContent = '本课堂的全部记录均为演示数据。';
+    if (auth.role === 'teacher') {
+      const board = await api(path + '/export'), settings = await api('/api/classroom/status');
+      const gates = settings.gates[course.key] || [false,false,false,false];
+      const choices = course.stages.map((text,i) => {
+        const label = node('label',''), check = document.createElement('input');
+        check.type = 'checkbox'; check.checked = gates[i]; label.append(check, ' 开放环节' + (i+1) + ' · ' + text); host.append(label); return check;
+      });
+      const save = node('button','保存教学环节');
+      save.onclick = async () => {
+        try {await api('/api/classroom/gates', {method:'POST', headers:{'Content-Type':'application/json'},body:JSON.stringify({session:settings.session,gates:{[course.key]:choices.map(x=>x.checked)}})});status.textContent='开放状态已保存';}
+        catch(e) {status.textContent=e.message;}
+      }; host.append(save);
+      host.append(node('h2','学生作品'));
+      for (const record of board.students) {
+        const card = node('section',''), entries = record.value.answers || {};
+        card.append(node('h3',record.username+' · '+Object.keys(entries).length+'/4'));
+        course.stages.forEach((title,i) => card.append(node('p', title+' · '+(entries[i+1] || '尚未提交')))); host.append(card);
+      }
+      if (!board.students.length) host.append(node('p','本课时还没有提交的作品。'));
+      const download = node('a','下载本班 JSON 作品');const blob = new Blob([JSON.stringify({...board,demo:auth.demo},null,2)],{type:'application/json'});
+      download.href=URL.createObjectURL(blob);download.download=code+(auth.demo?'-演示数据':'')+'.json';host.append(download);
+      return;
+    }
+    let {value,revision,gates} = await api(path+'/state'), pending=false;
+    course.stages.forEach((title,i) => {
+      const stage = i+1,card=node('section',''), label=node('label',course.questions?.[i] || title);
+      card.append(node('h2','环节'+stage+' · '+title));const input=document.createElement('textarea');input.maxLength=5000;
+      label.append(input);card.append(label);input.value=value.answers?.[stage] || '';
+      const save=node('button',gates[i]?'提交本环节':'等待教师开放');save.disabled=input.disabled=!gates[i];
+      save.onclick=async () => {
+        if(pending||!input.value.trim())return;pending=true;save.disabled=true;
+        const next={...value,answers:{...value.answers,[stage]:input.value.trim()}};
+        try {const result=await api(path+'/state',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify({expected_revision:revision,stage,value:next})});value=next;revision=result.revision;status.textContent='已保存 '+Object.keys(next.answers).length+'/4 个环节';}
+        catch(e){status.textContent=e.message+'。保留本页文字，核对后再试。';}finally{pending=false;save.disabled=false;}
+      };
+      card.append(save);host.append(card);
+    });
+  } catch(e) { status.textContent=e.message; }
+})();
+</script></body></html>

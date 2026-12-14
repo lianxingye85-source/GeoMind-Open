@@ -1,0 +1,37 @@
+第八课时教学地图：数据与制图说明
+
+1. 真实海岸线
+Natural Earth, 1:10m Physical Vectors / Land, v5.1.1.
+说明：https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-land/
+公共领域许可：https://www.naturalearthdata.com/about/terms-of-use/
+实际下载文件：https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson
+下载日期：2026-11-07。
+源文件保存在 source/ne_10m_land.geojson。
+所有矢量地图仅使用自然陆地形状，无政区界线；SVG中的海岸线来自上述数据，经视窗裁剪和小于0.6像素的显示简化。
+
+2. 海底地形
+GEBCO 2023, Bathymetry BlueGreen DRA GCS；由美国新罕布什尔大学海岸与海洋测绘中心（UNH–CCOM）地图服务提供。
+服务：https://gis.ccom.unh.edu/server/rest/services/GEBCO2023/GEBCO_2023_Bathymetry_BlueGreen_DRA_GCS/MapServer
+请求：/export?bbox=110%2C15%2C135%2C35&bboxSR=4326&imageSR=4326&size=2000%2C1600&format=png32&f=image
+范围：110—135°E、15—35°N；原图2000×1600像素，等经纬显示。
+原始文件 gebco_three_straits.png 原样保留；bathymetry.svg 内嵌同一PNG，增加中文定位标签，保证作为HTML img加载时图像完整，不依赖外网。
+动态拉伸（DRA）渲染无固定水深数值色标。因此只标相对深浅，不将颜色转换为米数，不编造等深线。
+
+3. 投影与同尺度对比
+区域位置图采用等距圆柱投影，标准纬线25°N。经度乘cos(25°)，纬度等距。
+compare.svg三个面板经差均8°、纬差均10°，绘图区尺寸相同、投影参数与像素比例相同；标注200km参照尺在25°N附近有效。不同纬度实际东西距离仍有自然差异。
+全球路线图用等经纬投影；bathymetry.svg沿用原服务等经纬显示。
+
+4. 教学示意
+彩色航路为人工选择的海上路径示意，用于比较空间连接、替代路径和网络联系，不作为实际船舶导航数据或精确里程依据。
+港口使用城市/港区近似地理坐标，非码头位置。
+全球图显示上海—鹿特丹两条示意路径，节点与方向支持“同一出发地、同一目的地”比较。
+shelf.svg为海底地貌概念剖面，不对应任何具体海峡，也不表示实测剖面。
+
+5. 生成与检查
+运行 python generate_maps.py 生成所有SVG。
+生成脚本只依赖Python标准库与本地海岸线GeoJSON；生成bathymetry.svg还需 ../research_assets/gebco_three_straits.png。
+10幅SVG均为1600×1000，中文标签使用 Noto Sans CJK SC / Microsoft YaHei，支持浏览器缩放。数值经纬标签24px，核心标签25—42px。
+
+
+2026-11-07 标注排版修订：ports.svg、alternatives.svg、luzon.svg、miyako.svg 调整文字与引线；所有地图海岸线、画布和经纬映射保持不变。新增真实案例图片及许可详见 ../sources/IMAGE_SOURCES.json。

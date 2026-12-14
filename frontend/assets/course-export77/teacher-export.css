@@ -1,0 +1,63 @@
+#page-teacher #course-export77 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 20px;
+  margin: 0 0 16px;
+  padding: 17px 21px;
+  color: #214d42;
+  background: #f9f3e3;
+  border: 1px solid #ccb889;
+  border-left: 4px solid #48725f;
+  border-radius: 7px;
+  scroll-margin-top: 24px;
+}
+#course-export77 > div:first-child { flex: 1 1 260px; min-width: 0; }
+#course-export77 strong { font-size: 18px; letter-spacing: .03em; }
+#course-export77 [role=status] {
+  margin: 4px 0 0;
+  font: 15px/1.55 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  overflow-wrap: anywhere;
+  color: #536356;
+}
+#page-teacher #course-export77:is([data-state=error], [data-state=warning]) {
+  border-left-color: #a35332;
+}
+#course-export77:is([data-state=error], [data-state=warning]) [role=status] { color: #8e3924; }
+#course-export77[aria-busy=true] [role=status]::before {
+  display: inline-block;
+  content: "";
+  width: .75em;
+  height: .75em;
+  border: 2px solid #b1bfae;
+  border-top-color: #245342;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: -.1em;
+  animation: export-spin .8s linear infinite;
+}
+@keyframes export-spin { to { transform: rotate(360deg); } }
+#course-export77 .export-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+#platform #page-teacher #course-export77 button {
+  font: 600 15px/1.45 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  padding: 10px 15px;
+  color: #285647 !important;
+  background: #fffdf6 !important;
+  box-shadow: none;
+  border: 1px solid #a69c7a;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#platform #page-teacher #course-export77 #course-export77-download {
+  color: #fffdf0 !important;
+  background: #245445 !important;
+  border-color: #245445;
+}
+#course-export77 button[hidden] { display: none !important; }
+#course-export77 button:hover:enabled { filter: brightness(.91); }
+#course-export77 button:disabled { opacity: .65; cursor: wait !important; }
+#course-export77 button:focus-visible { outline: 3px solid #bd8e39; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  #course-export77[aria-busy=true] [role=status]::before { animation: none; }
+}

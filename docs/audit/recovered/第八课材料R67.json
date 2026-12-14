@@ -1,0 +1,98 @@
+{
+ "criteria": [
+  {
+   "id": "connection",
+   "name": "空间连接",
+   "prompt": "它位于哪里？连接哪两片海域？哪些方向的航线可能经过这里？",
+   "evidence": "地图位置、海域与岛屿、航线方向"
+  },
+  {
+   "id": "navigation",
+   "name": "通航条件",
+   "prompt": "宽度、水深和具体航道怎样影响船舶通过？还需要核查什么条件？",
+   "evidence": "海底地形、航道水深、船舶吃水、风浪与流速"
+  },
+  {
+   "id": "alternative",
+   "name": "替代代价",
+   "prompt": "原通道受阻后从哪里绕行？增加哪些距离、时间与组织成本？",
+   "evidence": "起讫港相同的路线比较、航程、航时、补给与中转"
+  },
+  {
+   "id": "network",
+   "name": "网络联系",
+   "prompt": "哪些港口、货物或地区依赖这条通道？影响会怎样传到远处？",
+   "evidence": "分时段船流、货种、港口联系、运输与生产安排"
+  }
+ ],
+ "cards": [
+  {
+   "id": "hu",
+   "title": "1945年：从地图走向国家处境",
+   "text": "抗战后期，胡焕庸把台湾与琉球放在中国沿海—西太平洋的联系中研究。1945年出版的《台湾與琉球》先写位置、地形和产业，再梳理历史联系，最后讨论交通与国防。在第1页，他比较台湾海峡与台湾东侧海域的水深；在结尾，他把岛屿位置与海上交通、国家安全联系起来。",
+   "task": "观察原著位置页与附图：他用了哪两类地理证据？任选一条，说明这条证据怎样支持他的判断。",
+   "note": "课堂把原著的研究组织方式转化为四类判断。现代船流、替代成本由本课继续调查。",
+   "sourceKeys": [
+    "hu",
+    "hu_ecnu"
+   ],
+   "images": [
+    "hu_original_005.jpg",
+    "hu_original_037.jpg",
+    "hu_original_050.jpg"
+   ]
+  },
+  {
+   "id": "seafloor",
+   "title": "海底也有高低起伏",
+   "text": "大陆架是大陆边缘向海延伸的较平缓海底；海槽是较狭长的海底低地。读海底地形图，先辨认宽浅海域与深水通道，再比较它们与岛屿、航路的位置。判断船能否通过，要看具体航道的水深、船舶吃水和富余水深，也要看风浪、流速、航道组织等条件。",
+   "task": "在三海峡中各找一项与通航有关的自然条件，并指出你还想查看哪张航道资料。",
+   "sourceKeys": [
+    "shelf",
+    "gebco",
+    "luzon"
+   ]
+  },
+  {
+   "id": "panama",
+   "title": "2023年巴拿马：海路为什么怕少雨？",
+   "text": "巴拿马运河通过船闸升降船舶，运行需要淡水。2023年流域降水偏少，湖泊蓄水承压。运河管理局在当年12月公告中给出的日通行量为22艘，正常水平为36艘，并宣布2024年1月16日起调至24艘。",
+   "task": "把影响链补完整：降水减少 → 湖泊蓄水承压 → ______ → 等待或改线。它属于四类标准中的哪一类？",
+   "sourceKeys": [
+    "panama"
+   ]
+  },
+  {
+   "id": "redsea",
+   "title": "2024年红海：绕开风险，为何仍会堵港？",
+   "text": "部分亚欧航线因红海安全风险改绕好望角。航程变长，既有到港时刻被打乱，船舶集中抵港，把影响传到了新加坡。新加坡交通部记录，2024年5月集装箱船平均等待靠泊约2—3天，6月降至不足2天。",
+   "task": "沿“航线改变—到港时间—港口作业”解释：远处一条通道的风险，怎样传到新加坡？",
+   "sourceKeys": [
+    "singapore"
+   ]
+  },
+  {
+   "id": "grain",
+   "title": "2022—2023年黑海：一条航路连接粮田和餐桌",
+   "text": "2022年7月建立的黑海谷物倡议，为乌克兰三个港口的粮食海运提供协调机制。到2023年7月，约3290万吨粮食等食品运往45个国家。它把产粮区、港口、土耳其海峡与进口地区连接起来。",
+   "task": "在图上串起“产粮区—港口—海峡—消费地”。若港口装得出，但途中通航安全受影响，供应链哪一步会改变？",
+   "sourceKeys": [
+    "grain",
+    "grain_faq"
+   ]
+  }
+ ],
+ "sources": {
+  "hu": "https://shimuchi.lib.u-ryukyu.ac.jp/collection/other/ot05701",
+  "hu_ecnu": "https://www.ecnu.edu.cn/info/1426/71132.htm",
+  "panama": "https://pancanal.com/en/panama-canal-to-increase-daily-transits-to-24-starting-in-january/",
+  "singapore": "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-global-shipping-capacity-and-preparedness-arising-from-red-sea-disruptions-and-container-space-demand/",
+  "grain": "https://www.un.org/en/black-sea-grain-initiative/achievements",
+  "grain_faq": "https://www.un.org/en/black-sea-grain-initiative/faq",
+  "unctad": "https://unctad.org/system/files/official-document/rmt2024_en.pdf",
+  "shelf": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-floor-features",
+  "gebco": "https://gis.ccom.unh.edu/server/rest/services/GEBCO2023/GEBCO_2023_Bathymetry_BlueGreen_DRA_GCS/MapServer",
+  "luzon": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10085979/",
+  "miyako": "https://www.nids.mod.go.jp/english/publication/east-asian/pdf/2011/east-asian_e2011_04.pdf"
+ }
+}

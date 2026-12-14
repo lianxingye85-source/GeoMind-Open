@@ -1,0 +1,102 @@
+/* Keep the existing paper/map layout; enlarge reading without fixed-height clipping. */
+body.agri2-v100-active .ag2-page{font-size:18px;line-height:1.7}
+body.agri2-v100-active .ag2-page p,body.agri2-v100-active .ag2-field label,body.agri2-v100-active .ag2-page input,body.agri2-v100-active .ag2-page select,body.agri2-v100-active .ag2-page textarea{font-size:18px!important;line-height:1.65}
+body.agri2-v100-active .ag2-page button{font-size:17px!important;min-height:42px;white-space:normal}
+body.agri2-v100-active .ag2-page textarea{min-height:105px;resize:vertical}
+body.agri2-v100-active #ag2GroupQuote,body.agri2-v100-active .ag2-reading-card50 p,body.agri2-v100-active #ag2GroupTasks{font-size:20px!important;line-height:1.85!important}
+body.agri2-v100-active .ag2-page th,body.agri2-v100-active .ag2-page td{font-size:17px!important}
+.ag2-page .ag2-grid-map>*{min-width:0}.ag2-page .ag2-time,.ag2-page .ag2-map-load-state{display:none!important}
+.l4-fill54{display:inline-flex;flex-wrap:wrap;gap:5px;border:2px solid #658864;border-radius:9px;padding:5px;background:#edf4e5}
+.l4-line-tip54{font-weight:bold;color:#234e3e;padding:12px;background:#f4e8c9;border-left:4px solid #a27032}
+#l4Sync53{bottom:84px!important;max-width:min(350px,calc(100vw - 24px))!important;padding:6px 10px!important;font-size:14px!important}
+#l4Sync53 #l4Text53{display:inline}#l4Sync53 #l4Error53{max-width:300px;font-size:13px}#l4Sync53 #l4Error53:empty,#l4Images53{display:none!important}
+#l4Sync53 #l4Error53{display:none}#l4Sync53:has(#l4Tools53:not([hidden])) #l4Error53{display:block}
+#l4ToolsToggle53{padding:3px 6px!important;margin:0 0 0 7px!important}body.agri2-v100-active .content{padding-bottom:85px!important}
+#l4Flow54{border:1px solid #ab9d76;padding:18px;border-radius:12px;margin:15px 0;background:#fff8e7}
+.l4-flow-nav54,.l4-editor-tools54{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#l4Flow54 button{border:1px solid #8c9977;border-radius:7px;padding:8px 12px;color:#244333;background:#fffaf0;cursor:pointer;margin:3px 0}
+#l4Flow54 button.active{background:#244e3d;color:white}#l4Flow54 label{display:block;margin:12px 0}
+#l4Flow54 textarea{box-sizing:border-box;width:100%;border:1px solid #b7b097;border-radius:7px;padding:10px;background:#fffdf5;color:#213e32}
+#l4Messages54{max-height:480px;overflow:auto;overscroll-behavior:contain;border:1px solid #bdb397;padding:12px;border-radius:9px;background:white}
+.l4-message54{padding:10px;margin:10px 0;background:#f6f4eb;border-radius:8px}.l4-message54 p{white-space:pre-wrap;overflow-wrap:anywhere}
+.l4-map-thumb54{width:min(360px,100%);display:block}.l4-map-thumb54 svg{width:100%;height:auto;display:block}
+#l4RevisionViewport54{overflow:hidden;position:relative;background:#e6e4d9;border:1px solid #aaa;max-height:640px;touch-action:none}
+#l4RevisionTransform54{position:relative;transform-origin:50% 50%;width:100%;line-height:0}#l4RevisionTransform54 img{width:100%;display:block;pointer-events:none}
+#l4RevisionCanvas54{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#l4Zoom54{position:fixed;inset:12px;z-index:28000;background:#fffaf0;color:#234231;border:2px solid #8a805a;border-radius:12px;padding:12px;display:flex;flex-direction:column}
+#l4Zoom54 header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#l4Zoom54 button{padding:8px;font-size:17px}#l4ZoomScroll54{overflow:auto;flex:1;min-height:0}#l4ZoomContent54 svg{width:100%;display:block}
+#l4Wait54{position:fixed;bottom:58px;left:12px;z-index:26009;background:#fff4ce;border:1px solid #a38d50;border-radius:9px;padding:10px;max-width:min(420px,calc(100vw - 24px));font-size:16px}
+#l4Wait54 button{margin-left:10px}#l4Zoom54[hidden],#l4Wait54[hidden],#l4Compare54[hidden],#l4Flow54 [hidden],#l4TeacherOpen53[hidden]{display:none!important}
+body.l4-teacher54 #tsbTeacherPanel,body.l4-teacher54 #tsb2TeacherPanel{display:none!important}
+#ag2AIPanel51 .ag2-ai-msg51{font-size:18px!important;line-height:1.75!important}
+#l4TeacherMaps53 section{border:1px solid #c0b798;border-radius:8px;padding:12px;margin:15px 0}#l4TeacherMaps53 img{max-height:660px;object-fit:contain;cursor:zoom-in}
+@media(max-width:1100px){body.agri2-v100-active .ag2-grid-map{grid-template-columns:minmax(0,1.2fr) minmax(280px,1fr)!important}.ag2-page .ag2-map-tools{flex-wrap:wrap!important}}
+@media(max-width:800px){body.agri2-v100-active .ag2-grid-map,body.agri2-v100-active .ag2-grid-2{grid-template-columns:minmax(0,1fr)!important}#l4Flow54{padding:10px}.l4-flow-nav54{display:grid;grid-template-columns:1fr 1fr}}
+/* The old case skin paints paragraph text gold; paper discussion cards need dark ink. */
+body.agri2-v100-active #l4Flow54,body.agri2-v100-active #l4Flow54 p,body.agri2-v100-active #l4Flow54 b,body.agri2-v100-active #l4Flow54 label,body.agri2-v100-active #l4Flow54 h3{color:#234333!important}
+body.agri2-v100-active #l4Flow54 textarea{color:#213e32!important;background:#fffdf5!important}
+body.agri2-v100-active #l4Flow54 #l4RoomStatus54{color:#9a361b!important}
+
+/* R55: one chat transcript, compact composer, readable assistant. */
+#ag2AIPanel51{width:min(720px,calc(100vw - 32px));height:min(820px,calc(100dvh - 32px));max-height:calc(100dvh - 32px)}
+#ag2AIPanel51 header{font-size:20px}#ag2AIPanel51 header small{font-size:15px}#ag2AIInput51{font-size:18px;min-height:95px}#ag2AIMessages51{padding:18px}#ag2AIPanel51 .ag2-ai-msg51{font-size:20px!important;line-height:1.8!important}
+#l4Flow54 #l4Phase-discussion{background:#102f2d;border:1px solid #a48e57;border-radius:12px;padding:18px;color:#f5e9c8}
+body.agri2-v100-active #l4Flow54 #l4Phase-discussion h3,body.agri2-v100-active #l4Flow54 #l4Members54{color:#f5e9c8!important}
+#l4Members54{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.l4-member55{border:1px solid #ad965c;border-radius:18px;padding:2px 12px;font-size:16px}
+#l4Messages54{height:360px;max-height:48dvh;min-height:220px;border-color:#617b63;background:#092421;display:flex;flex-direction:column;gap:10px;padding:14px}
+#l4Messages54:empty:before{content:'小组已建立，分享你的四线图，和同伴聊聊画线依据。';color:#e4d8b7;font-size:18px}
+#l4Messages54 .l4-message54{align-self:flex-start;max-width:84%;width:fit-content;background:#f0e5c5;border:1px solid #b49c60;margin:0;padding:10px 14px;flex-shrink:0;border-radius:2px 12px 12px 12px}
+#l4Messages54 .l4-message54.own{align-self:flex-end;background:#dcebd7;border-radius:12px 2px 12px 12px}#l4Messages54 .l4-message54 p{margin:5px 0!important;color:#213e32!important}
+#l4Compose55{display:flex;align-items:stretch;gap:10px;margin-top:12px}body.agri2-v100-active #l4Flow54 #l4MessageInput54{min-height:68px!important;height:68px;max-height:160px;flex:1;margin:0;resize:vertical}#l4Send54{min-width:90px;background:#e4c880!important}#l4Flow54 button:disabled{opacity:.6;cursor:wait}.l4-chat-actions55{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+body.agri2-v100-active #l4Flow54 #l4RoomStatus54{color:#f4d998!important;min-height:1.5em;margin:8px 0 0}#ag2Stage1Status{font-size:18px!important;line-height:1.7;white-space:normal;flex:1;min-width:230px}#ag2Stage1Status:not(.done){color:#b86525!important}.ag2-submit-row{flex-wrap:wrap;gap:12px}
+@media(max-width:650px){#ag2AIPanel51{right:8px;bottom:8px;width:calc(100vw - 16px);height:calc(100dvh - 16px)}#l4Flow54 #l4Phase-discussion{padding:10px}#l4Messages54 .l4-message54{max-width:90%}#l4Send54{min-width:64px}}
+
+/* R56: explicit next actions, balanced evidence cards and readable save results. */
+.l4-flow-nav54{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.25fr) auto minmax(0,1.3fr);gap:10px!important}.l4-flow-arrow56{color:#9a6a24;font-size:26px;font-weight:800;text-align:center}
+#l4Flow54 .l4-compare-cta56{background:#d5a449!important;color:#172e28!important;border:2px solid #886126!important;font-weight:800;box-shadow:0 2px 5px #0002}.l4-next56{display:flex;justify-content:flex-end;margin-top:14px}
+#ag2AIForm51 #l4AICompare56{width:100%;margin-top:8px;background:#edcf91;font-size:17px}.l4-chat-head55{position:relative;padding-right:100px}#l4Flow54 #l4Leave56{position:absolute;right:0;top:0;padding:3px 7px;min-height:30px;font-size:13px!important;background:transparent!important;color:#c8c9b6!important;border-color:#607b67;box-shadow:none}
+body.agri2-v100-active #ag2LineTable .ag2-line-row{display:grid!important;grid-template-columns:54px minmax(0,1fr)!important;align-items:start!important;gap:14px;padding:18px;text-align:left;width:100%;box-sizing:border-box}
+#ag2LineTable .l4-line-content56{display:flex;flex-direction:column;gap:6px;min-width:0;overflow-wrap:anywhere;word-break:normal}#ag2LineTable .l4-line-label56{font-size:15px!important;font-weight:400;color:#d5dfc6!important}#ag2LineTable strong{font-size:20px;line-height:1.6;display:block}#ag2LineTable .l4-line-factor56{font-size:18px;line-height:1.65;overflow-wrap:anywhere}
+body.agri2-v100-active #ag2Stage1Status,body.agri2-v100-active #ag2Stage3Status{color:#f5d58d!important;font-size:18px!important;line-height:1.7;min-width:0}body.agri2-v100-active .ag2-status.done{color:#a6e5bb!important}
+#ag2-stage3-map{scroll-margin-top:90px}.l4-overlay-tip56{font-size:18px!important;margin:8px 0!important}#ag2-stage3-map .ag2-layer-controls52>b{font-size:24px!important}#ag2-stage3-map .ag2-layer-controls52 label{display:grid;grid-template-columns:minmax(160px,240px) minmax(80px,1fr) 60px;gap:12px;align-items:center}#ag2-stage3-map input[type=range]{width:100%;min-width:0}
+#l4Messages54 .pending56{opacity:.8}#l4Messages54 .pending56 small{font-size:14px;color:#6b603d}
+@media(max-width:800px){.l4-flow-nav54{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}.l4-flow-nav54>.l4-flow-arrow56:nth-child(4){display:none}.l4-flow-nav54>button{font-size:16px!important}#ag2-stage3-map .ag2-layer-controls52 label{grid-template-columns:minmax(0,1fr) 55px}#ag2-stage3-map .ag2-layer-controls52 label input{grid-column:1;grid-row:auto}#ag2-stage3-map .ag2-layer-controls52 label output{grid-column:2}}
+/* R57: modest reading increase, flexible layout, and the signed final-map memorial. */
+body.agri2-v100-active .ag2-page{font-size:19px}
+body.agri2-v100-active .ag2-page :is(p,label,input,select,textarea,li),body.agri2-v100-active #case43Seal-004 :is(p,label,textarea){font-size:19px!important;line-height:1.7}
+body.agri2-v100-active .ag2-page :is(button,th,td){font-size:18px!important}
+body.agri2-v100-active .ag2-page :is(small,.muted,.ag2-note){font-size:16px!important}
+body.agri2-v100-active :is(#ag2GroupQuote,.ag2-reading-card50 p,#ag2GroupTasks){font-size:21px!important}
+body.agri2-v100-active #case43Bar{height:auto;min-height:70px}body.agri2-v100-active #case43Axis{min-height:76px;height:auto}
+body.agri2-v100-active #case43Axis .case43-tab{font-size:18px}body.agri2-v100-active #case43Axis small{font-size:15px}
+body.agri2-v100-active #case43Bar :is(b,button){font-size:17px}body.agri2-v100-active #case43Rail button{font-size:16px}
+#l4Sync53{font-size:15px!important}#l4Sync53 #l4Error53{font-size:14px}#ag2AIPanel51 .ag2-ai-msg51{font-size:21px!important}#ag2AIInput51{font-size:19px!important}
+body.agri2-v100-active #ag2LineTable .l4-line-label56{font-size:16px!important}.l4-wheel-tip57{font-size:16px}
+body.agri2-v100-active #ag2Stage5Status{font-size:19px!important;white-space:normal}
+#l4Finale57{width:min(1040px,94vw);max-height:92dvh;box-sizing:border-box;padding:0;border:2px solid #a9915f;border-radius:14px;background:#faf5e8;color:#244b3b;font:19px/1.7 system-ui;overflow:auto}
+#l4Finale57::backdrop{background:#061b20cf}#l4Finale57 header{display:flex;align-items:center;justify-content:space-between;gap:15px;position:sticky;top:0;background:#244b3b;color:#fff2cf;padding:12px 24px;z-index:2}#l4Finale57 header h2{font-size:23px;margin:0}
+#l4Finale57 button{font:inherit;background:#f1d99f;color:#244b3b;border:1px solid #ad8d50;border-radius:7px;padding:9px 16px;cursor:pointer}#l4Finale57 button:disabled{opacity:.6;cursor:wait}.l4-finale-body57{padding:26px}.l4-celebrate57 h1{font-size:clamp(24px,3vw,34px);line-height:1.4}.l4-finale-seal57{font-weight:800;color:#8a4836}.l4-final-map57{max-width:780px;margin:auto}.l4-final-map57 svg{width:100%;display:block;background:white;border:1px solid #c1b18a}
+#l4Finale57 blockquote{white-space:pre-wrap;overflow-wrap:anywhere;margin:20px 0;padding:16px;border-left:4px solid #ad8d50;background:#efe7d1}.l4-finale-actions57{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+#l4Sheets57 canvas{width:100%;height:auto;display:block;box-shadow:0 2px 12px #0002}#l4Sheets57 section{margin:24px 0}#l4Sheets57 button{margin-top:12px}
+.l4-confetti57{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}.l4-confetti57 i{position:absolute;top:-30px;width:9px;height:16px;animation:l4fall57 2.7s var(--delay) ease-out both}@keyframes l4fall57{from{transform:translateY(0) rotate(0);opacity:1}to{transform:translateY(90vh) rotate(var(--turn));opacity:0}}
+@media(max-width:800px){body.agri2-v100-active #case43Bar{flex-wrap:wrap}body.agri2-v100-active #case43Axis .case43-tab{font-size:16px}#l4Finale57 header{padding:10px 14px}.l4-finale-body57{padding:16px}}
+@media(prefers-reduced-motion:reduce){.l4-confetti57{display:none}}
+/* R58: fitted drawing and comparison workspaces, with controls in the same view. */
+#l4RevisionViewport54{height:clamp(260px,calc(100dvh - 330px),620px);max-height:none;min-height:0;position:relative;overflow:hidden}
+#l4RevisionTransform54{position:absolute;left:50%;top:50%;width:600px;transform-origin:center;max-width:none}
+#l4RevisionTransform54 img{position:relative;width:100%;height:auto;max-width:none}
+#l4Phase-revise:fullscreen{background:#fff8e7;padding:16px;box-sizing:border-box;overflow:auto}#l4Phase-revise:fullscreen #l4RevisionViewport54{height:calc(100dvh - 230px)}
+body.agri2-v100-active .l4-comparison-grid58{display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+body.agri2-v100-active #ag2-stage3-map .l4-overlay-work58{display:grid;grid-template-columns:minmax(0,1fr) 250px;height:clamp(300px,calc(100dvh - 230px),680px);min-width:0;gap:0;overflow:hidden}
+body.agri2-v100-active #ag2-stage3-map .ag2-viewer-vp{height:100%!important;min-height:0!important;position:relative;overflow:hidden}
+body.agri2-v100-active #ag2-stage3-map .ag2-viewer-transform{position:absolute!important;inset:auto!important;left:50%!important;top:50%!important;width:var(--fit-width58,400px)!important;height:auto!important;transform-origin:50% 50%!important;max-width:none!important}
+body.agri2-v100-active #ag2-stage3-map .ag2-viewer-transform img{position:relative!important;inset:auto!important;width:100%!important;height:auto!important;display:block;max-width:none!important}
+body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:16px;min-width:0;box-sizing:border-box;height:100%;overflow:auto;border-left:1px solid #c3b38c}
+body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52>b{font-size:22px!important}
+body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52 label{display:grid;grid-template-columns:minmax(0,1fr) 52px;gap:8px;line-height:1.5;margin:0}
+body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52 input{grid-row:2;grid-column:1;width:100%;min-width:0;margin:0;height:28px}
+body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52 output{grid-row:2;grid-column:2;font-size:18px;text-align:right}
+#ag2LayerStatus52{line-height:1.5}#ag2-stage3-map .ag2-viewer-note{display:none}
+.l4-comparison-grid58 #ag2LineTable{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.l4-map-pair58{display:grid;grid-template-columns:1fr 1fr;gap:20px}.l4-map-pair58 h3{font-size:21px}
+@media(max-width:700px){body.agri2-v100-active #ag2-stage3-map .l4-overlay-work58{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 112px;height:clamp(350px,calc(100dvh - 215px),680px)}body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-left:0;border-top:1px solid #c3b38c;overflow:hidden}body.agri2-v100-active #ag2-stage3-map .ag2-layer-controls52 :is(b,p,small){display:none}.l4-map-pair58{grid-template-columns:1fr}.l4-comparison-grid58 #ag2LineTable{grid-template-columns:1fr}}

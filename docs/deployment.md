@@ -29,11 +29,15 @@ bash scripts/start.sh
 python3 scripts/manage.py check
 ```
 
-三个入口应分别返回 HTTP 200。用学生体验提交第四课作品，再在同一浏览器切换到教师体验提取作品。首次安装会创建 `.venv`、权限为 600 的 `.env` 和 `runtime/data`。再次安装会保留已有密码和数据。按 Ctrl+C 停止服务。
+三个入口应分别返回 HTTP 200。点「学生体验」进入第一课时（01），封存第一判断。确认保存后退出，在同一浏览器点「教师体验」，选择第一课时，刷新调查记录并调阅刚才的案卷。首次安装会创建 `.venv`、权限为 600 的 `.env` 和 `runtime/data`。再次安装会保留已有密码和数据。按 Ctrl+C 停止服务。
 
 ## 二、在全新服务器上安装
 
-### 1. 上传完整 ZIP
+### 1. 获取工程文件
+
+如果直接克隆仓库，请先完成第 2 步中的 Ubuntu 依赖安装，然后在包含 `README.md` 的工程根目录运行 `sudo bash deploy/ubuntu.sh install`。如果使用 GitHub 的 Download ZIP，请先解压，进入包含 `backend`、`frontend` 和 `deploy` 的目录，按同样方法安装。下文的固定文件名和 `GeoMind/` 目录仅适用于独立部署包。
+
+#### 使用独立部署包
 
 先在阿里云控制台核对新服务器的公网 IP，远程登录这台服务器。将 `GeoMind_Public_v1.0.zip` 上传到当前登录用户的主目录（执行 `pwd` 和 `ls -lh` 核对）。Windows 用户也可以在 ZIP 所在的文件夹打开 PowerShell，执行下面三行，按提示输入实际登录名和 IP。
 
